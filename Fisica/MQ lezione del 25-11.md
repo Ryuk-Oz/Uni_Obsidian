@@ -114,7 +114,7 @@ In MQ le funzioni d'onda che abbiamo incontrato fin'ora si comportano come campi
 
 1. Traslazioni ($d=1$):
 $$
-	\varphi'(x)=T(a)\psi(x)=e^{ -a \frac{d}{dx} }\psi(x)=e^{ -\frac{i}{\hbar}a\hat{p}_{x} }\psi(x)
+	\psi'(x)=T(a)\psi(x)=e^{ -a \frac{d}{dx} }\psi(x)=e^{ -\frac{i}{\hbar}a\hat{p}_{x} }\psi(x)
 $$
    E l'operatore impulso è il generatore infinitesimo delle traslazioni.
    Generalizzando a $d=3$ abbiamo invece:
@@ -227,6 +227,35 @@ $$
 E so che $L_{+}Y^{-\frac{1}{2}}_{\frac{1}{2}}\to Y^{\frac{1}{2}}_{{\frac{1}{2}}}$.
 Ricostruindo $Y^{\frac{1}{2}}_{\frac{1}{2}}$ in questo modo otteniamo un risultato diverso da quello che otteniamo costruendo l'armonica da 0. Non è possibile costruire uno spettro coerente.
 
+### Simmetrie e leggi di conservazione
+
+Come si trasformano gli operatori?
+
+Le leggi di trasformazione per gli stati $\ket{\alpha}$ si possono tradurre in termini di trasformazioni di operatori. Sia $T$ un operatore di trasformazione, ad esempio $T(a)$, $R_{z}(\delta \varphi)$ che agisce sugli stati $\ket{\alpha}\in \mathcal{H}$ come:
+$$
+	\ket{\alpha} \underset{T}{\longrightarrow} \ket{\alpha'}\equiv T\ket{\alpha}  
+$$
+Nei casi che abbiamo incontrato fin'ora, $T^{\dagger}=T$, quindi:
+$$
+	\bra{\alpha'}T^{\dagger}=\bra{\alpha} T^{-1}  
+$$
+Dato un operatore $Q$ definiamo l'operatore trasformato ($Q'$) sotto l'azione di T chiedendo che:
+$$
+\bra{\alpha} Q'\ket{\beta}\equiv \bra{\alpha'} Q\ket{\beta'}  	
+$$
+Questo produce una definizione esplicita di $Q'$.
+$$
+	\bra{\alpha'}Q\ket{\beta'}=\bra{\alpha}T^{\dagger}QT\ket{\alpha} \implies Q'=T^{\dagger}QT    
+$$
+**Oss:**
+Posso passare facilmente al linguaggio delle $\psi$. Usiamo come esempio l'operatore di traslazione
+$$
+	\ket{\alpha} \to \ket{\alpha'} \equiv T(a)\ket{\alpha} 
+$$
+$$
+	\braket{ x | \alpha' }\equiv \psi_{\alpha}(x)\equiv \psi_{\alpha}'(x)=\bra{x} T(a)\ket{\alpha}=\int dy\;\underbrace{\bra{x}T(a)\ket{y}}_{\braket{ x | y+a }=\delta(x-y-a) } \braket{ y | \alpha } =\psi_{\alpha}(x-a)       
+$$
+**Oss:** $\bra{\alpha'}Q\ket{\alpha'} \neq \bra{\alpha}Q\ket{\alpha}$.
 
 
 

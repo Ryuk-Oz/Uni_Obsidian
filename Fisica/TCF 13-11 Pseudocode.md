@@ -26,3 +26,13 @@ Prendi upper limit all'interno dell'intervallo scelto
 Definisci la box
 Genera eventi e dividili in 2 con if
 calcola integrale
+
+
+Decadimento ricorsivo
+
+parto da 100
+n = 10
+dopo un ciclo chiamo nuovamente la funzione con (50,9)
+Poi la chiamo di nuovo con (25,8)
+Poi la chiamo con (12,7)
+ecc...

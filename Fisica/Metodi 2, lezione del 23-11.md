@@ -308,4 +308,4 @@ $$
 	1-c & c-a-b & b
 	\end{Bmatrix}
 $$
-
+(Che corrisponde all'equazione ipergeometrica)
