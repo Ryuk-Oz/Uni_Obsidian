@@ -1,0 +1,209 @@
+
+### 2. Combinazione dello spin/momento angolare
+
+Q:
+- Qual è lo spin totale per un sistema di 2 particelle con spin $S_{1}$ e $S_{2}$?
+- e per una particella con spin $S_{1}$ e momento angolare $l$?
+
+$$
+	\vec{S}_{\text{totale}}=\vec{S}_{1}+\vec{S}_{2}
+$$
+anche:
+$$
+	\vec{J}=\vec{L}+\vec{S}
+$$
+Vogliamo trovare una base di autostati per $S_{tot}$ e $J$.
+
+#### 2.1 Struttura dello spazio di Hilbert
+
+Per un sistema di 2 particelle con $S_{1}$ e $S_{2}$, lo spazio di Hilbert per la particella 1, $\mathcal{H}$, ha dimensione $2S_{1}+1$. $\mathcal{H}_{2}$ per la particella $2$ ha dimensione $2S_{2}+1$.
+$$
+	\ket{S_{k},m_{k}} \in \mathcal{H}_{k}\quad k=1,2
+$$
+$$
+	S_{k,z}\ket{S_{k},m_{k}}=\hbar m_{k}\ket{S_{k},m_{k}}  
+$$
+$$
+	S^2_{k}\ket{S_{k},m_{k}}=\hbar^2 S_{k}(S_{k}+1)\ket{S_{k},m_{k}} 
+$$
+Lo spazio di Hilbert per spin totale è:
+$$
+	\mathcal{H}=\mathcal{H}_{1}\otimes \mathcal{H}_{2}
+$$
+lo stato $\ket{\psi}\in \mathcal{H}$ può essere scritto come:
+$$
+	\ket{\psi}=\ket{\psi_{1}}\otimes \ket{\psi_{2}}   
+$$
+dove $\ket{\psi_{k}}\in \mathcal{H}_{k}$.
+
+Facciamo un esempio:
+Condideriamo $S_{1}=1$ e $S_{2}=\frac{1}{2}$. Usiamo una rappresentazione matriciale in cui:
+$$
+	\ket{1,0}=\begin{pmatrix}
+	0 \\
+	1 \\
+	0
+	\end{pmatrix} 
+$$
+$$
+	\ket{\frac{1}{2}, \frac{1}{2}} = \begin{pmatrix}
+	1 \\
+	0
+	\end{pmatrix} 
+$$
+Ricordando:
+$$
+	S_{1z}=\hbar\begin{pmatrix}
+	1 & 0 & 0 \\
+	0 & 0 & 0 \\
+	0 & 0 & -1
+	\end{pmatrix}\qquad S_{2z}=\frac{\hbar}{2}\begin{pmatrix}
+	1 & 0 \\
+	0 & -1
+	\end{pmatrix}
+$$
+Dal prodotto tensoriale tra 2 oggetti di dimensione 3 e 2 ci aspettiamo un oggetto di dimensione 6 ($\text{dim}(\mathcal{H}_{1}=3, \, \text{dim}(\mathcal{H}_{2})=3\implies \text{dim}(\mathcal{H}_{1}\otimes \mathcal{H}_{2})=6)$.
+$$
+	\ket{1,0}\otimes \ket{1/2, 1/2}  = \begin{pmatrix}
+	0 \\
+	0 \\
+	1 \\
+	0 \\
+	0 \\
+	0
+	\end{pmatrix}
+$$
+Adesso costruiamo gli operatori $\vec{S}_{1}$ e $\vec{S}_{2}$ ma nello spazio $\mathcal{H}=\mathcal{H}_{1}\otimes \mathcal{H}_{2}$.
+$$
+	\vec{S}=\vec{S}_{1}\otimes \mathbb{1}+\mathbb{1}\otimes \vec{S}_{2}
+$$
+Dove ho fatto il prodotto tensoriale con l'identità della dimensione dello spin opposto.
+$$
+	S_{1x}\otimes \mathbb{1}= \frac{\hbar}{\sqrt{ 2 }}\begin{pmatrix}
+	0 & 1 & 0 \\
+	1 & 0 & 1 \\
+	0 & 1 & 0
+	\end{pmatrix}\otimes \begin{pmatrix}
+	1 & 0 \\
+	0 & 1
+	\end{pmatrix}=\frac{\hbar}{2}\begin{pmatrix}
+	0 & 0  & 1 & 0 & 0 & 0\\
+	0 & 0 & 0 & 1 & 0 & 0 \\
+	1 & 0 & 0 & 0 & 1 & 0 \\
+	0 & 1 & 0 & 0 & 0 & 1 \\
+	0 & 0 & 1 & 0 & 0 & 0 \\
+	0 & 0 & 0 & 1 & 0 & 0
+	\end{pmatrix}
+$$
+Posso "facilmente" verificare che:
+$$
+	(S_{1x}\otimes \mathbb{1})(\ket{S_{1},m_{1}}\otimes \ket{S_{2},m_{2}} )=(S_{1x}\ket{S_{1},m_{1}} )\otimes \ket{S_{2},m_{2}} 
+$$
+
+#### 2.2 Gli autostato di momento angolare totale
+
+se $\ket{S,m}\in \mathcal{H}$ è un autostato di $\vec{S}$ totale.
+$$
+	S^2\ket{S,m}=\hbar^2s(s+1)\ket{S,m}  
+$$
+$$
+	S_{z}\ket{S,m}=\hbar m \ket{S,m}  
+$$
+In generale:
+$$
+	\ket{S\,m} \neq \ket{S_{1}\,m_{1}} \otimes \ket{S_{2}\,m_{2}}  
+$$
+dove $\ket{S_{k}\,m_{k}}$ sono gli autostati di $S_{k}$.
+Come costruisco una base di autostati?
+Facciamo il conto esplicito.
+$$
+	S_{z}(\ket{S_{1}m_{1}} \otimes \ket{S_{2}m_{2}}) =(S_{1z}\ket{S_{1}m_{1}} )\otimes \ket{S_{2}m_{2}}+\ket{S_{1}m_{1}}\otimes (S_{2z}\ket{S_{2}m_{2}} )  
+$$
+Applicando quello che sappiamo sugli autovalori di $S_{z}$ troviamo:
+$$
+	S_{z}(\ket{S_{1}m_{1}} \otimes \ket{S_{2}m_{2}})=\hbar (m_{1}+m_{2})\ket{S_{1}m_{1}} \otimes \ket{S_{2}m_{2}} \implies \ket{S_{1}m_{1} }\otimes \ket{S_{2}m_{2}} \text{ è un autostato di }S_{z} 
+$$
+
+Per $S^2$ invece?
+$$
+	\begin{aligned}
+	&S^2(\ket{S_{1}m_{1}}\otimes \ket{S_{2}m_{2}}  )= \\
+	&=(S^2_{1}\ket{S_{1}m_{1}} )\otimes \ket{S_{2}m_{2}}+\ket{S_{1}m_{1}} \otimes (S_{2}^2\ket{S_{2}m_{2}} ) +2\sum_{i=xy}(S_{1i}\ket{S_{1}m_{1}} )\otimes (S_{2i}\ket{S_{2}m_{2}} )=\\
+	&=\hbar^2(s_{1}(s_{1}+1)+s_{2}(s_{2}+1)+2m_{1}m_{2})\ket{s_{1}m_{1}}\otimes \ket{s_{2}m_{2}} +2\sum_{i=xy}(S_{1i}\ket{s_{1}m_{1}}\otimes S_{2i}\ket{s_{2}m_{2}}  ) 
+	\end{aligned}
+$$
+Per calcolare gli autostati di $S_{x}$ e $S_{y}$ possiamo usare gli operatori $S_{\pm}$.
+$$
+	\begin{aligned}
+	2(S_{1x}\otimes S_{2x}+S_{1y}\otimes S_{2y})=\frac{1}{2}((S_{1+}+S_{1-})\otimes (S_{2+}+S_{2-})-(S_{1+}-S_{1-})\otimes (S_{2+}-S_{2-}))
+	\end{aligned}
+$$
+(ricordandoci che $S_{\pm}=S_{x}\pm iS_{y}$)
+
+Espandendo tutti i termini troviamo:
+$$
+2(S_{1x}\otimes S_{2x}+S_{1y}\otimes S_{2y})=S_{1+}\otimes S_{2-}+S_{1-}\otimes S_{2+}
+$$
+Ricordandoci che:
+$$
+	S_{\pm}\ket{s\,m}=\underbrace{\hbar \sqrt{ s(s+1)-m(m+1) }}_{f_{\pm}(x,y)}\ket{s\,m\pm_{1}}  
+$$
+$$
+	\begin{aligned}
+	S^2(\ket{S_{1}m_{1}}\otimes \ket{S_{2}m_{2}}  )= &\hbar^2[(s_{1}(s_{1}+1)+s_{2}(s_{2}+1)+2m_{1}m_{2})\ket{s_{1}m_{1}}\otimes \ket{s_{2}m_{2}} + \\
+	+&  f_{+}(s_{1},m_{1})f_{-}(s_{2}m_{2})\ket{s_{1},m_{1}+1} \otimes \ket{s_{2},m_{2}-1}+\\ 
+	+&f_{-}(s_{1},m_{1})f_{+}(s_{2}m_{2})\ket{s_{1},m_{1}-1}\otimes \ket{s_{2},m_{2}+1}  ]
+	\end{aligned}
+$$
+
+Come posso costruire una base di autostati per spin totale in $\mathcal{H}$? Abbiamo più metodi.
+
+1. Costruiamo la rappresentazione seplicita della matrice $S^2$ (nella base di 
+   $\ket{s_{1}m_{1}}\otimes \ket{s_{2}m_{2}}$ )per poi diagonalizzarla.
+$$
+	[S^2]_{\ket{s_{1}m_{1}}\otimes \ket{s_{2}m_{2}}}=U\underbrace{[S^2]_{\ket{sm} }}_{\text{matrice diagonale}}U^T
+$$
+$U$ è un cambio di base unitario.
+$$
+	\ket{s\,m}_{x}=U_{xy}(\ket{s_{1}m_{1}} \otimes \ket{s_{2}m_{2}} )_{y}
+$$
+I coefficienti di questa espensione sono noti come coefficienti di Clebsh-Gordon.
+$$
+	\ket{s,m}=\sum_{m_{1},m_{2}} C^{sm}_{s_{1}m_{1}s_{2}m_{2}} \ket{s_{1}m_{1}}\otimes \ket{s_{2}m_{2}}  
+$$
+LA CHIEDE ALL'ESAME
+
+2. Osserviamo che se i valori di $m_{1}$ e $m_{2}$ sono massimali o minimali lo stato 
+   $\ket{s_{1},\pm s_{1}}\otimes \ket{s_{2},\pm s_{2}}$ è autostato di $S^2$.
+
+Iniziamo studiando il caso massimale:
+$$
+	\begin{aligned}
+	S^2\ket{s_{1},s_{1}}\otimes \ket{s_{2},s_{2}} &=\hbar^2 (s_{1}(s_{1}+1)+s_{2}(s_{2}+1)+2s_{1}s_{2}\ket{s_{1}s_{1}}\otimes \ket{s_{2}s_{2}} = \\
+	&=\hbar^2(s_{1}+s_{2})(s_{1}+s_{2}+1)\ket{s_{1}s_{1}}\otimes \ket{s_{2}s_{2}} =\hbar^2(s)(s+1)\ket{s\,s} \\
+	&	\implies \ket{s_{1}s_{1}}\otimes \ket{s_{2}s_{2}}=\ket{s_{1}+s_{2},\,s_{1}+s_{2}}   
+	\end{aligned} 
+$$
+Ora possiamo applicare $S_{-}\in \mathcal{H}$ per trovare gli autostati $\ket{s_{1}+s_{2},m}$ 
+dove $m=s_{1}+s_{2},\dots,-s_{1}-s_{2}$.
+E abbiamo $2(s_{1}+s_{2})+1$ autostati di $S^2,S_{z}$.
+Confrontandoli con le dimensioni di $\mathcal{H}$:
+$$
+	\text{dim}(\mathcal{H})=(2s_{1}+1)(2s+1)>2(s_{1}+s_{2})+1
+$$
+Gli altri stati hanno diversi valori di $S$. I possibili valori sono:
+$$
+	s=s_{1}+s_{2},s_{1}+s_{2}-1,\dots,|s_{1}-s_{2}|
+$$
+Possiamo mostrare che:
+$$
+	\sum^{s_{1}+s_{2}}_{s=|s_{1}-s_{2}|}(2s+1)=(2s_{1}+1)(2s_{2}+1)
+$$
+Per gli autostati con $s<s_{1}+s_{2}$ dobbiamo iniziare con un Ansatz per lo stato $\ket{s,s}$ usando gli autostati $\ket{s_{1}\,m_{1}}\otimes \ket{s_{2}\,m_{2}}$ dove $m_{1}+m_{2}=s$.
+
+Ora siamo pronti a fare un esercizio esplicito.
+aggiungi ultima parte su spazi di Hilbert come combinazione lineare
+
+
+
+NOTA: CAMBIA S in s NEGLI AUTOSTATI

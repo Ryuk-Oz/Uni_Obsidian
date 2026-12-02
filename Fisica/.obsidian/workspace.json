@@ -4,11 +4,39 @@
     "type": "split",
     "children": [
       {
-        "id": "46b1d9b5893dcac5",
+        "id": "33ba6420b8c8063d",
         "type": "tabs",
         "children": [
           {
-            "id": "2aa0afa1fa51430e",
+            "id": "a83e65fd61f2a68d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Esercitazione di MQ del 2-12.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Esercitazione di MQ del 2-12"
+            }
+          },
+          {
+            "id": "3cb20a9a9b5202b8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Esercitazione MQ 30-11.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Esercitazione MQ 30-11"
+            }
+          },
+          {
+            "id": "74b7ea1fdb1a2ffe",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -22,7 +50,21 @@
             }
           },
           {
-            "id": "157a6120daf3a2d5",
+            "id": "18381166cc2b32f6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Metodi 2 lezione dell'1-12.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Metodi 2 lezione dell'1-12"
+            }
+          },
+          {
+            "id": "896ff980b9290583",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -35,7 +77,8 @@
               "title": "Metodi 2 lezione del 26-11"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -200,12 +243,19 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "2aa0afa1fa51430e",
+  "active": "74b7ea1fdb1a2ffe",
   "lastOpenFiles": [
     "Metodi 2 lezione del 26-11.md",
-    "Metodi 2 lezione del 30-11.md",
+    "Metodi 2 lezione del 2-12.md",
+    "Metodi 2 lezione dell'1-12.md",
     "Metodi 2, lezione del 23-11.md",
+    "Esercitazione di MQ del 2-12.md",
+    "Esercitazione MQ dell'1-12.md",
+    "Esercitazione MQ 30-11.md",
+    "Metodi 2 lezione del 30-11.md",
+    "Gal 2 Lezione del 24-11.md",
     "MQ lezione del 25-11.md",
+    "Computazione lezione del 30-11.md",
     "Destructured Notes/Destructured intro alla probabilità/Proprietà generali delle catene di Markov.md",
     "Uni/Uni Terzo Anno/Intro alla Probabilità/6.Catene di Markov discrete.md",
     "Destructured Notes/Destructured intro alla probabilità/Problemi di non convergenza.md",
@@ -221,15 +271,8 @@
     "Uni/Uni Terzo Anno/MQ 1/0. Meccanica quantistica 1.md",
     "Uni/Uni Terzo Anno/MQ 1/2.Equazione di Shrödinger.md",
     "Destructured Notes/Destructured MQ1/Equazione di Shrödinger per la particella libera NON-ralativistica in 1-d.md",
-    "Uni/Uni Terzo Anno/Metodi 2/1.Mappe conformi e Continuazione Analitica.md",
-    "Destructured Notes/Destructured Metodi 2/Continuazione analitica.md",
-    "Uni/Uni Terzo Anno/Intro alla Probabilità/0. Intro alla probabilità.md",
     "Self study/Untitled",
-    "Appunti presi direttamente a lezione/Metodi/Metodi 2 lezione del 12-11.md",
     "Pasted image 20261126091706.png",
-    "Gal 2 Lezione del 24-11.md",
-    "Appunti presi direttamente a lezione/Gal/Gal 2 lezione del 13-11.md",
-    "Destructured Notes/Destructured intro alla probabilità/Fondamenti di Calcolo Combinatorio.md",
     "Pasted image 20261125090953.png",
     "Pasted image 20261125090201.png",
     "Pasted image 20261124095918.png",

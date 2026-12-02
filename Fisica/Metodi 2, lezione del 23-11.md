@@ -195,7 +195,7 @@ All'infinito questa va come $\sim \frac{B_{1}+B_{2}+B_{3}}{z^4}$, cioè $\infty$
 
 Calcoliamo l'equazione indiciale in un punto fuchsiano generico:
 $$
-	p_{0}=\lim_{ z \to x_{i} } P(z)(z-\xi_{i})=Ai
+	p_{0}=\lim_{ z \to \xi_{i} } P(z)(z-\xi_{i})=Ai
 $$
 $$
 	q_{0}=\lim_{ z \to \xi_{i} }Q(z)(z-\xi_{i})^2 = \frac{B_{i}}{(\xi_{i}-\xi_{i+1})(\xi_{i}-\xi_{i-1})}=\hat{B}_{i} 
@@ -214,10 +214,10 @@ $$
 
 Se come punti fuchsiani avessi scelto $\xi_{1},\xi_{2}, \infty$ avrei avuto:
 $$
-		P(z)=\frac{A_{1}}{z-\xi_{1}}+\frac{A_{2}}{z-\xi_{2}}+\frac{A_{3}}{z-\xi_{3}}
+		P(z)=\frac{A_{1}}{z-\xi_{1}}+\frac{A_{2}}{z-\xi_{2}}
 $$
 $$
-		Q(z)=\frac{1}{\prod^3_{i=1} (z-\xi_{i})}\left[ \frac{B_{1}}{z-\xi_{1}}+\frac{B_{2}}{z-\xi_{2}}+C \right]
+		Q(z)=\frac{1}{\prod^2_{i=1} (z-\xi_{i})}\left[ \frac{B_{1}}{z-\xi_{1}}+\frac{B_{2}}{z-\xi_{2}}+C \right]
 $$
 A questo punto ricalcoliamo l'equazone indiciale (per il punto attorno all'infinito):
 $$
@@ -240,7 +240,7 @@ E troviamo effettivamente
 $$
 	\sum^3_{i=1}\alpha_{i}+\beta_{i}=3-2=1
 $$
-
+(in generale $n-2$).
 ### Simbolo di Riemann
 
 Il comportamento della soluzione dipende dai 3 punti singolari, e dalle soluzioni all'equazione indiciale. Queste informazioni sono racchiuse nel simbolo di Riemann.
@@ -252,7 +252,7 @@ $$
 	\end{Bmatrix}
 $$
 Questi simboli permettono di semplificare notevolemente la soluzione.
-Posso ad esempio scambiare le colonne del simbolo di riemann, infatti i punti del piano complesso non sono ordinati.
+Posso ad esempio scambiare le colonne del simbolo di riemann, infatti i punti del piano complesso non sono ordinati. Oppure posso invertire $\alpha$ e $\beta$ di una singola colonna, in quanto la scelta di quale sia la prima soluzione dell'equazione indiciale è totalmente arbitraria. Ulteriormente, l'equazione differenziale è lineare, dunque $P$ è determinato a meno di una costante moltiplicativa.
 Altre proprietà meno ovvie sonmo se le seguenti:
 $$
 		P \begin{Bmatrix}
@@ -269,7 +269,7 @@ dove ho applicato una trasformazione di moebius:
 $$
 	z'=\frac{az+b}{cz+d}, \qquad \xi_{i}'= \frac{a\xi_{i}+b}{c\xi_{i}+d}
 $$
-Con un po' di conti questo si può verificare (prova a casa).
+Con un po' di conti questo si può verificare (fatto sul quaderno, non ritengo utile riportarlo, nel caso volessi rifarlo ricordati che $ad-bc=1$, io ho verificato che ad ogni $\xi'_{i}$ corrispondesse la stessa equazione indiciale, forse si può operare direttamente sulla soluzione).
 Possiamo dimostrarlo facilemte localmente:
 $$
 	\begin{aligned}
@@ -294,13 +294,34 @@ $$
 $$
 
 Con $\gamma_{1}+\gamma_{2}+\gamma_{3}=0$
-...
-...
+Questa proprietà risulta particolarmente utile nella semplificazione dele soluzioni. Prendendo ad esempio come soluzione:
+$$\begin{aligned}
+
+	&\hat{u}(z)=A(z-\xi_{1})^{\alpha_{1}-\gamma_{1}}+B(z-\xi_{1})^{\beta_{1}-\gamma_{1}} \\
+	\implies &u(z)=(z-\xi_{1})^{\gamma_{1}}\hat{u}(z)=A(z-\xi_{1})^{\alpha_{1}}+B(z-\xi_{2})^{\beta_{1}}
+\end{aligned}
+$$
+Andando a considerare il caso di natura più generale potremmo prendere una soluzione di questo tipo:
 $$
 	\hat{u}=k_{1}(z-\xi_{1})^{\alpha_{1}-\gamma_{1}} \sum^\infty_{k=0} c_{k}(z-\xi_{1})^k+k_{2}(z-\xi_{2})^{\beta_{1}-\gamma_{1}}\sum_{k=0}^\infty d_{k}(z-\xi_{1})^k+\dots
 $$
-Così facendo posso andare ad annullare degli indici.
-e posso sempre ricondurmi al caso di simbolo di Riemann:
+Così facendo posso sempre trovare una nuova soluzione equivalente $\hat{u}$ per la quale due tra i sei indici $\alpha_{i}, \beta_{i}$ si annullano.
+
+Nel caso in cui uno dei 3 punti Fuchsiani sia l'infinito ho:
+
+$$
+	P \begin{Bmatrix}
+	\xi_{1} & \xi_{2} & \infty \\
+	\alpha_{1} & \alpha_{2} & \alpha_{3}  & z\\
+	\beta_{1} & \beta_{2} & \beta_{3}
+	\end{Bmatrix}=(z-\xi_{1})^{\gamma_{1}}(z-\xi_{2})^{\gamma_{2}}P\begin{Bmatrix}
+	\xi_{1} & \xi_{2} & \infty \\
+	\alpha_{1}-\gamma_{1} & \alpha_{2}-\gamma_{2} & \alpha_{3}-\gamma_{3} & z \\
+	\beta_{1}-\gamma_{1} & \beta_{2}-\gamma_{2} & \beta_{3}-\gamma_{3}
+	\end{Bmatrix}
+$$
+con $\gamma_{3}=-\gamma_{1}-\gamma_{2}$
+Sfruttando queste proprietà, posso sempre ricondurmi al caso di simbolo di Riemann:
 $$
 	P=\begin{Bmatrix}
 	0 & 1 & \infty \\

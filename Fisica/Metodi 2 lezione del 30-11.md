@@ -133,3 +133,112 @@ Questo ci fa pensare che l'ipergeometrica abbia un taglio tra $z=1$ e $z=\infty$
 Ci aspettiamo un problema in $z=1$ già dalla rappresentazione in serie.
 Talvolta questa condizione è riscritta come $|\text{arg}(1-z)|<\pi$.
 
+### Trasformazioni che mappano ipergeometriche in ipergeometriche
+
+Per far mandare equazioni ipergeometriche in equazioni ipergeometriche (ovvero simboli di Riemann in simboli di Riemann), non basta una qualunque trasformazione di SL(2C). Infatti, non mi basta scambiare $0$ e $\infty$ trascurando il comportamento di altri punti, ma devo sempre mantenere anche $1$ come punto Fuchsiano.
+Costruiamo tutte le trasformazioni di questo tipo partendo proprio da SL(2C).
+$$
+	w=\frac{az+b}{cz+d}
+$$
+$$
+	\begin{cases}
+	w=z & 0\to{0} & 1\to 1 & \infty\to \infty \\
+	w=1-z & 0\to 1 & 1\to 0 & \infty\to \infty \\
+	w=\frac{1}{z} & 0\to \infty & 1\to 1 & \infty\to 0 \\
+	w=\frac{z}{z-1} & 0\to 0 & 1\to \infty & \infty\to 1 \\
+	w=\frac{1}{1-z} & 0\to 1 & 1\to \infty & \infty \to 0 \\
+	w=\frac{z-1}{z} & 0 \to \infty & 1\to0 & \infty\to 1 
+	\end{cases}
+$$
+$$
+	P\begin{Bmatrix}
+	0 & 1 & \infty \\
+	0 & 0 & a & z \\
+	1-c & c-a-b & b
+ 	\end{Bmatrix} =(1-z)^{c-a-b}P\begin{Bmatrix}
+	0 & 1 & \infty \\
+	0 & a+b+c & c-b & z \\
+	1-c & 0 & c-a
+	\end{Bmatrix}
+$$
+E ho trovato una nuova soluzione della prima equazione, che posso riscrivere come:
+$$
+	v(z)=(1-z)^{c-a-b} F(c-b,c-a,c,z)
+$$
+Questa nuova soluzione dev'essere riscrivibile sottoforma di integrale generale:
+$$
+	v(z)=k_{1}F(a,b,c,z)+k_{2}z^{1-c}F(a+1-c,b+1-c,2-c,z)
+$$
+Ora, si vede dalla forma di $v(z)$ che questa è regolare in $z=0$.
+$$
+	v(z)=1+O(z)
+$$
+e questo è possibile solo nel caso in cui $k_{2}=0$ altrimenti avrei un comportamento singolare in $z=0$.
+Dunque l'espressione di $v$ è proporzionale a $F(a,b,c,z)$ e $v(z)\underset{z\to{0}}{\sim}k_{1}=0$ e ho trovato un altro modo di scrivere la stessa funzione ipergeometrica.
+$$
+	v(z)=(1-z)^{c-a-b} F(b-c,a-c,c,z)=F(a,b,c,z)
+$$
+Questa prende il nome di AUTOTRASFORMAZIONE della $F$.
+
+Proviamo ora ad applicare la quarta trasformazione, lasciando $0$ invariato:
+$$
+	P\{ * \}=P\begin{Bmatrix}
+	0 & \infty & 1 \\
+	0 & 0 & a & \frac{z}{z-1} \\
+	1-c & c-a-b & b
+	\end{Bmatrix}= \left( 1-\frac{z}{z-1} \right)^a P\begin{Bmatrix}
+	0 & 1 & \infty \\
+	0 & 0 & a & \frac{z}{z-1} \\
+	1-c & b-a & c-b
+	\end{Bmatrix}
+$$
+$1-\frac{z}{z-1}=\frac{z-1-z}{z-1}=\frac{1}{1-z}$.
+Dunque:
+$$
+	= (1-z)^{-a}P\begin{Bmatrix}
+	0 & 1 & \infty \\
+	0 & 0 & a  & \frac{z}{z-1}\\
+	1-c & b-a & c-b
+	\end{Bmatrix}
+$$
+E posso ragionare in modo analogo a prima:
+$$
+	v_{a}(z)=(1-z)^{-a}F\left( a,c-b,c, \frac{z}{z-1} \right)
+$$
+Questa è sviluppabile come serie di Taylor in $z$, pertanto è regolare in $0$ e nuovamente $k_{2}=0$ e $v_{a}(z)\propto F(a,b,c,z)$ e nuovamente ho:
+$$
+	v_{a}(z)=(1-z)^{-a}F\left( a,c-b,c, \frac{z}{z-1} \right)=F(a,b,c,z)
+$$
+A differenza di quella di prima, questa ci dà dei vantaggi sul fronte della continuazione analitica.
+Converge infatti per $|\frac{z}{z-1}|<1\implies |z-1|^2>|z|^2$, cioè:
+$$
+	(x^2-1)^2+y^2>x^2+y^2\implies-2x+1>0\implies x< \frac{1}{2}
+$$
+Converge in un intero semipiano!
+
+In modo analogo posso ottenere $v_{b}$ scambiando $a$ e $b$.
+
+Possiamo anche trovare questa rappresentazione a partire dalla rappresentazione integrale.
+$$
+	F(a,b,c,z)=\frac{\Gamma(c)}{\Gamma(b)\Gamma(c-b)}\int^1_{0} dt\, t^{b-1} (1-t)^{c-b-1} (1-zt)^{-a}
+$$
+Faccio il cambio di variabile $1-t=s$.
+$$
+	F(a,b,c,z)=(\dots)\int^1_{0}ds\, (1-s)^{b-1}s^{c-b-1}(1-z+sz)^{-a}=()(1-z)^{-a}\int^1_{0} ds (1-s)^{b-1}s^{c-b-1}\left( 1-\frac{z}{z-1}s \right)^{-a}
+$$
+Chiamiamo $\frac{z}{z-1}=w$, $c-b=b'$:
+$$
+	F(a,b,c,z)=\frac{\Gamma(c)}{\Gamma(c-b')\Gamma(b')}(1-z)^{-a}\int^1_{0}ds\,(1-s)^{c-b'-1} s^{b'-1} (1-ws)^{-a}=(1-z)^{-a}F(a,b',c,w)=v_{a}(z)
+$$
+
+
+
+INSERISCI NELLA PARTE INERENTE LA RAPPRESENTAZIONE INTEGRALE.
+
+Partendo dalla relazione integrale è molto facile valutare il comportamento di F in $1$.
+$$
+		\lim_{ z \to 1^{-} } F(a,b,c,z)=\frac{\Gamma(c)}{\Gamma(b)\Gamma(c-b)}\int^1_{0} dt\, t^{b-1} (1-t)^{c-b-1-a}=\frac{\Gamma(c)}{\Gamma(b)\Gamma(c-b)}B(b,c-b-a)=\frac{\Gamma(c)\Gamma(c-b-a)}{\Gamma(c-a)\Gamma(c-b)}
+$$
+
+
+

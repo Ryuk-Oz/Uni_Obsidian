@@ -188,7 +188,7 @@ $$
 	1-c & c-a-b & b
 	\end{Bmatrix}
 $$
-La soluzione intorno a $0$ di quest'equazione prende il nome di FUNZIONE IPERGEOMETRICA.
+La **soluzione intorno a 0** di quest'equazione prende il nome di FUNZIONE IPERGEOMETRICA.
 
 Dal teorema di Fuchs sappiamo che:
 $$
@@ -227,16 +227,20 @@ $$
 $$
 Facendo la scelta banale $c_{0}=1$ (normalizzazione) e analizzando i primi termini troviamo che:
 $$
-	c_{k+1}=\frac{1}{k!} \frac{(a)_{k}(b)_{k}}{(c)_{k}}
+	c_{k}=\frac{1}{k!} \frac{(a)_{k}(b)_{k}}{(c)_{k}}
 $$
 dove $(a)_{k}$ è il simbolo di Pochhammer.
 $$
-	(a)_{k}=a(a+1)(a+2)\dots(a+k)= \frac{\Gamma(a+k)}{\Gamma(a)}
+	(a)_{k}=a(a+1)(a+2)\dots(a+k-1)= \frac{\Gamma(a+k)}{\Gamma(a)}
 $$
 Dunque la soluzione all'ipergeometrica è:
-$$
-	F(a,b,c,z)=\sum^\infty_{k=0} \frac{1}{k!} \frac{(a)_{k}(b)_{k}}{(c)_{k}}z^k=\frac{\Gamma(c)}{\Gamma(a)\Gamma(b)} \sum^\infty_{k=0} \frac{1}{k!} \frac{\Gamma(a+k)\Gamma(b+k)}{\Gamma(c+k)}z^k
-$$
+
+>[!abstract] Funzione ipergeometrica
+>
+>$$
+>	F(a,b,c,z)=\sum^\infty_{k=0} \frac{1}{k!} \frac{(a)_{k}(b)_{k}}{(c)_{k}}z^k=\frac{\Gamma(c)}{\Gamma(a)\Gamma(b)} \sum^\infty_{k=0} \frac{1}{k!} \frac{\Gamma(a+k)\Gamma(b+k)}{\Gamma(c+k)}z^k
+>$$
+
 Questa converge nel cerchio unitario centrato in $z=0$.
 
 Torniamo al simbolo di Riemann:
@@ -255,7 +259,18 @@ Questo continua ad essere il simbolo di Riemann di un'ipergeometrica, con $c'$ a
 $$
 	1-c'=c-1\implies c'=2-c
 $$
-Dunque:
+$$
+	a'=a+1-c, \quad b'=b+1-c
+$$
+Trovo il simbolo:
+$$
+	P\begin{Bmatrix}
+	0 & 1 & \infty \\
+	0  & 0 & a' & z \\
+	1-c' & c-a-b & b'
+	\end{Bmatrix}
+$$
+L'ipergeometrica associata è
 $$
 	F(a',b',c',z)=F(a+1-c,b+1-c,2-c,z)
 $$
@@ -263,14 +278,18 @@ Questa ci permette di scrivere l'altra soluzione all'equazione:
 $$
 	u_{2}=z^{1-c} F(a+1-c,b+1-c,2-c,z)
 $$
-La soluzione generale è dunque:
-$$
-	u(z)=k_{1} F(a,b,c,z)+k_{2} z^{1-c}F(a+1-c,b+1-c,2-c,z)
-$$
+E possiampo scrivere la soluzione generale
+
+>[!abstract] Soluzione generale di un equazione ipergeometrica intorno a 0
+>
+>$$
+>	u(z)=k_{1} F(a,b,c,z)+k_{2} z^{1-c}F(a+1-c,b+1-c,2-c,z)
+>$$
+
 Se $c$ è un intero negativo, tutto questo non funziona, infatti $(c)_{k}=0, \; \forall c\in \mathbb{N}_{-}$.
 Se invece $c$ è un intero positivo, allora per lo stesso motivo non esiste 
 $F(a+1-c,b+1-c,2-c,z)$.
-Dunque $c \not\in \mathbb{N}$.
+Dunque $c \not\in \mathbb{N}$. Questo ha senso anche ripensando a quello che si è visto a metodi $1$, sappiamo infatti che per $c$ intero nella soluzione deve comparire un termine logaritmico altrimenti le mie 2 soluzioni $u_{1}$ e $u_{2}$ non sarebbero linearmente indipendenti.
 
 
 
