@@ -209,9 +209,9 @@ Posso riscriverla come:
 $$
 	\dot{S}=-k\sum_{ij} w_{ij}p_{j}\ln \frac{p_{i}}{p_{j}}=\frac{k}{2}\left( \sum_{ij} w_{ij}p_{j}\ln \frac{p_{j}}{p_{i}}-\sum_{ij}w_{ji}p_{i}\ln \frac{p_{j}}{p_{i}} \right)=\frac{k}{2}\sum_{ij}(w_{ij}p_{j}-w_{ji}p_{i})\ln \frac{w_{ij}}{w_{ji}}
 $$
-Combiniamo i 2 a formare l'entropia totale dell'universo:
+Combiniamo i 2 a formare la produzione di entropia totale dell'universo:
 $$
 	\dot{\sigma}=-\frac{\dot{Q}}{T}+\dot{S}=\frac{k}{2}\sum_{ij}(w_{ij}p_{j}-w_{ji}p_{i})\ln \frac{w_{ij}p_{j}}{w_{ji}p_{i}}\geq 0
 $$
-
+Maggiore di $0$ perchè il primo e il secondo termine hanno sempre lo stesso segno.
 

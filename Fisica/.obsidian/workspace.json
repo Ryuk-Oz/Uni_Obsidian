@@ -4,81 +4,39 @@
     "type": "split",
     "children": [
       {
-        "id": "33ba6420b8c8063d",
+        "id": "046cd39bbad23f3f",
         "type": "tabs",
         "children": [
           {
-            "id": "a83e65fd61f2a68d",
+            "id": "0574fcee4dc4da41",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Esercitazione di MQ del 2-12.md",
+                "file": "Computazione lezione del 10-12-2026.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Esercitazione di MQ del 2-12"
+              "title": "Computazione lezione del 10-12-2026"
             }
           },
           {
-            "id": "3cb20a9a9b5202b8",
+            "id": "9976af3d98762636",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Esercitazione MQ 30-11.md",
+                "file": "Self study/Untitled/Basic Fluid Dynamics.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Esercitazione MQ 30-11"
-            }
-          },
-          {
-            "id": "74b7ea1fdb1a2ffe",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Metodi 2 lezione del 30-11.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Metodi 2 lezione del 30-11"
-            }
-          },
-          {
-            "id": "18381166cc2b32f6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Metodi 2 lezione dell'1-12.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Metodi 2 lezione dell'1-12"
-            }
-          },
-          {
-            "id": "896ff980b9290583",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Metodi 2 lezione del 26-11.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Metodi 2 lezione del 26-11"
+              "title": "Basic Fluid Dynamics"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -243,45 +201,45 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "74b7ea1fdb1a2ffe",
+  "active": "9976af3d98762636",
   "lastOpenFiles": [
+    "Pasted image 20261211000604.png",
+    "Pasted image 20261210234639.png",
+    "Pasted image 20261210234605.png",
+    "Pasted image 20261210233307.png",
+    "Computazione lezione del 10-12-2026.md",
+    "Pasted image 20261210145121.png",
+    "Pasted image 20261210141700.png",
+    "Pasted image 20261210133919.png",
+    "Gal 2 lezione del 10-12.md",
+    "Gal 2 lezione del 4-12.md",
+    "Gal 2 lezione del 27-11.md",
+    "Computazione, lezione del 9-12.md",
+    "Computazione lezione del 3-12.md",
+    "Computazione lezione del 30-11.md",
+    "Fisica della computazione lezione dell'11-11.md",
+    "MQ esercitazione del 9-12.md",
+    "Metodi 2 lezione del 30-11.md",
+    "Uni/Uni Terzo Anno/Metodi 2/4.Funzione Gamma di Eulero.md",
+    "Destructured Notes/Destructured Metodi 2/Analiticità della funzione Gamma.md",
+    "Destructured Notes/Destructured Metodi 2/Definizione della funzione Gamma.md",
+    "Destructured Notes/Destructured Metodi 2/Continuazione di Gamma usando la Beta.md",
+    "Destructured Notes/Destructured Metodi 2/Definizione della Beta di Eulero.md",
+    "Uni/Uni Terzo Anno/Metodi 2/0. Metodi 2.md",
     "Metodi 2 lezione del 26-11.md",
     "Metodi 2 lezione del 2-12.md",
+    "Fisica della computazione lezione del 12-11.md",
     "Metodi 2 lezione dell'1-12.md",
-    "Metodi 2, lezione del 23-11.md",
+    "Metodi 2 lezione del 3-12.md",
     "Esercitazione di MQ del 2-12.md",
-    "Esercitazione MQ dell'1-12.md",
     "Esercitazione MQ 30-11.md",
-    "Metodi 2 lezione del 30-11.md",
-    "Gal 2 Lezione del 24-11.md",
-    "MQ lezione del 25-11.md",
-    "Computazione lezione del 30-11.md",
-    "Destructured Notes/Destructured intro alla probabilità/Proprietà generali delle catene di Markov.md",
-    "Uni/Uni Terzo Anno/Intro alla Probabilità/6.Catene di Markov discrete.md",
-    "Destructured Notes/Destructured intro alla probabilità/Problemi di non convergenza.md",
-    "Uni/Uni Terzo Anno/Intro alla Probabilità/2.Probabilità condizionata.md",
-    "Uni/Uni Terzo Anno/Intro alla Probabilità/1.Introduzione e concetti base di teoria della probabilità.md",
-    "Gal 2 lezione del 27-11.md",
-    "Self study/Untitled/Basic Fluid Dynamics.md",
-    "Uni/Uni Terzo Anno/Metodi 2/0. Metodi 2.md",
-    "Uni/Uni Terzo Anno/MQ 1/8. Momento angolare in meccanica quantistica.md",
-    "Destructured Notes/Destructured MQ1/Autofunzioni del momento angolare, armoniche sferiche.md",
-    "Destructured Notes/Destructured Metodi 2/Continuazione di Gamma usando la Beta.md",
-    "Destructured Notes/Destructured MQ1/Momento angolare in coordinate sferiche.md",
-    "Uni/Uni Terzo Anno/MQ 1/0. Meccanica quantistica 1.md",
-    "Uni/Uni Terzo Anno/MQ 1/2.Equazione di Shrödinger.md",
-    "Destructured Notes/Destructured MQ1/Equazione di Shrödinger per la particella libera NON-ralativistica in 1-d.md",
+    "Destructured Notes/Destructured Metodi 2/Continuazione analitica per ricorrenza fattoriale e poli della funzione Gamma.md",
+    "Metodi 2, lezione del 23-11.md",
     "Self study/Untitled",
     "Pasted image 20261126091706.png",
     "Pasted image 20261125090953.png",
     "Pasted image 20261125090201.png",
     "Pasted image 20261124095918.png",
-    "immagini/Pasted image 20261112111641.png",
-    "immagini/Pasted image 20261112155440.png",
-    "immagini/Pasted image 20261112155340.png",
-    "immagini/Pasted image 20261112154720.png",
-    "immagini/Pasted image 20261111170408.png",
-    "immagini/Pasted image 20261111135654.png",
     "Unicità",
     "Appunti presi direttamente a lezione/MQ1",
     "Appunti presi direttamente a lezione/Metodi",

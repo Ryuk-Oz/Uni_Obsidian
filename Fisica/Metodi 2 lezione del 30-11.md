@@ -6,10 +6,11 @@ Definiamo una nuova funzione:
 $$
 	\bar{F}(a,b,c,z)=\frac{1}{\Gamma(c)}\Gamma(a,b,c,z)
 $$
-Per $c$ intero negativo questa non esiste.
-Si tratta ancora di una soluzione dell'ipergeometrica? NO. Studiamo il caso $c=-N$.
+Abbiamo appurato che per $c$ intero negativo $F(a,b,c,z)$ non esiste, cosa succede se provo a rimuovere questa singolarità dividendo per $\Gamma(c)$ (singolare per $c \in \mathbb{Z}^-$?
+Si tratta ancora di una soluzione dell'ipergeometrica? In generale no, cosa succede in casi più specifici? 
+Studiamo il caso $c=-N$.
 $$
-	\bar{F}(a,b,-N,z)=\frac{1}{\Gamma(a)\Gamma(b)}\sum^\infty_{k=0} \frac{\Gamma(a+k)\Gamma b+k}{k! \,\Gamma(-N+k)}z^k=\frac{1}{\Gamma(a)\Gamma(b)}\sum^\infty_{k=N+1} \frac{\Gamma(a+k)\Gamma b+k}{k! \,\Gamma(-N+k)}z^k
+	\bar{F}(a,b,-N,z)=\frac{1}{\Gamma(a)\Gamma(b)}\sum^\infty_{k=0} \frac{\Gamma(a+k)\Gamma b+k}{k! \,\Gamma(-N+k)}z^k=\frac{1}{\Gamma(a)\Gamma(b)}\sum^\infty_{k=N+1} \frac{\Gamma(a+k)\Gamma (b+k)}{k! \,\Gamma(-N+k)}z^k
 $$
 Cambiamo indice. Sia $k=l+N+1\implies l=k-N-1$.
 $$
@@ -18,21 +19,26 @@ $$
 Osservo che $\Gamma(l+1)=l!$ e $(l+1+N)! = \Gamma(N+2+l)$.
 In questo modo posso riscrivere la nuova funzione come:
 $$
-	\bar{F}=\frac{\Gamma(a+N+1)\Gamma(b+N+1)}{\Gamma(a)\Gamma(b)\Gamma(N+2)} \frac{\Gamma(N+2)}{\Gamma(a+N+1)\Gamma(b+N+1)} z^{N+1} \sum^\infty_{l=0} \frac{\Gamma(a+N+1+l)\Gamma(b+N+1+l)}{l! \,\Gamma(N+2+L)}z^l
+	\begin{aligned}
+	\bar{F}=&\frac{\Gamma(a+N+1)\Gamma(b+N+1)}{\Gamma(a)\Gamma(b)\Gamma(N+2)} \frac{\Gamma(N+2)}{\Gamma(a+N+1)\Gamma(b+N+1)}\\
+	 &z^{N+1} \sum^\infty_{l=0} \frac{\Gamma(a+N+1+l)\Gamma(b+N+1+l)}{l! \,\Gamma(N+2+L)}z^l
+	\end{aligned}
 $$
 Dunque:
 $$
-	\frac{F(a,b,-N,z)}{F(-N)}=\frac{\Gamma(a+N+1)\Gamma(b+N+1)}{\Gamma(a)\Gamma(b)(N+1)!}F(a+N+1,b+N+1,N+2,z)\;z^{N+1}
+	\bar{F}(a,b,-N,z)=\frac{\Gamma(a+N+1)\Gamma(b+N+1)}{\Gamma(a)\Gamma(b)(N+1)!}F(a+N+1,b+N+1,N+2,z)\;z^{N+1}=\text{cost}\cdot u_{2}
 $$
+nel caso in cui $c\in \mathbb{Z}^-$.
+Dunque, nel caso in cui $c=-N$, $\bar{F}$ è soluzione dell'ipergeometrica, ed è esattamente la soluzione complementare a quella da cui siamo partiti.
 
-### Proprietà della funzione ipergeometrica
+Spesso è possibile ricndurre ipergeometriche a funzioni note:
 
 - Se $a$ o $b$ sono interi negativi l'ipergeometrica ri riconduce ad un polinomio.
 Ricordiamo infatti che:
 $$
 	(a)_{n}=a(a+1)\dots(a+n-1)\implies(-N)_{{N+1}}=-N(-N+1)\dots(-N+N)=0
 $$
-Dunque (ricordando che $(1)_{n}=n!$):
+Altri esempi sono i sequenti (osservando che $(1)_{n}=n!$):
 $$
 	F(a,1,a,z)=F(1,b,b,z)=\sum^\infty_{k=0}z^k = \frac{1}{1-z}
 $$
@@ -61,6 +67,7 @@ A casa mostra che:
 $$
 	F\left( \frac{1}{2},1, \frac{3}{2},z^2 \right)= \frac{1}{2z} \log\left( \frac{1+z}{1-z} \right)
 $$
+Sfrutta l'integrazione tramite fratti semplici.
 ### Derivate dell'ipergeometrica
 
 Parto dalla serie e derivo termine a termine.
@@ -87,7 +94,6 @@ $$
 
 ### Metodi alternativi per scrivere la funzione ipergeometrica
 
-
 #### Rappresentazione di Gauss della funzione ipergeometrica
 
 $$
@@ -112,7 +118,10 @@ $$
 $$
 Troviamo:
 $$
-	F(a,b,c,z)=\frac{\Gamma(c)}{\Gamma(b)\Gamma(c-b)}\int^1_{0} dt\, t^{b-1} (1-t)^{c-b-1} \sum^\infty_{n=0} \binom{-a}{n} (-zt)^n=\frac{\Gamma(c)}{\Gamma(b)\Gamma(c-b)}\int^1_{0} dt\, t^{b-1} (1-t)^{c-b-1} (1-zt)^{-a}
+\begin{aligned}
+	F(a,b,c,z)&=\frac{\Gamma(c)}{\Gamma(b)\Gamma(c-b)}\int^1_{0} dt\, t^{b-1} (1-t)^{c-b-1} \sum^\infty_{n=0} \binom{-a}{n} (-zt)^n = \\
+	&=\frac{\Gamma(c)}{\Gamma(b)\Gamma(c-b)}\int^1_{0} dt\, t^{b-1} (1-t)^{c-b-1} (1-zt)^{-a}
+\end{aligned}
 $$
 
 >[!abstract] Rappresentazione di Gauss
@@ -133,7 +142,7 @@ Questo ci fa pensare che l'ipergeometrica abbia un taglio tra $z=1$ e $z=\infty$
 Ci aspettiamo un problema in $z=1$ già dalla rappresentazione in serie.
 Talvolta questa condizione è riscritta come $|\text{arg}(1-z)|<\pi$.
 
-### Trasformazioni che mappano ipergeometriche in ipergeometriche
+### Trasformazioni lineari di funzioni ipergeometriche
 
 Per far mandare equazioni ipergeometriche in equazioni ipergeometriche (ovvero simboli di Riemann in simboli di Riemann), non basta una qualunque trasformazione di SL(2C). Infatti, non mi basta scambiare $0$ e $\infty$ trascurando il comportamento di altri punti, ma devo sempre mantenere anche $1$ come punto Fuchsiano.
 Costruiamo tutte le trasformazioni di questo tipo partendo proprio da SL(2C).
@@ -230,7 +239,6 @@ Chiamiamo $\frac{z}{z-1}=w$, $c-b=b'$:
 $$
 	F(a,b,c,z)=\frac{\Gamma(c)}{\Gamma(c-b')\Gamma(b')}(1-z)^{-a}\int^1_{0}ds\,(1-s)^{c-b'-1} s^{b'-1} (1-ws)^{-a}=(1-z)^{-a}F(a,b',c,w)=v_{a}(z)
 $$
-
 
 
 INSERISCI NELLA PARTE INERENTE LA RAPPRESENTAZIONE INTEGRALE.
