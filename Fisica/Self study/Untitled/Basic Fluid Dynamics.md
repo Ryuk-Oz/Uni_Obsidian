@@ -6,6 +6,7 @@ Another thing to keep in mind is that fluid dynamics is an example of continuum 
 1. [[Material or convective derivative]]
 2. [[Components of a flow]]
 3. [[Conservation laws for a fluid]]
+4. [[Entropy production in a fluid]]
 ### Material or convective derivative
 
 Although conceptually it is easier to work in the Lagrangian description, when doing calculations the Eulerian description is often more handy. In this description we specify the fluid fields relative to a fixed reference frame through a position vector $\vec{r}$.
@@ -45,7 +46,7 @@ Now, using Gauss's divergence theorem we get:
 $$
 	\frac{dV}{dt}=\int_{S} d^2\vec{S}\cdot \vec{v}=\int_{V}d^3\vec{r}\, \vec{\nabla}\cdot \vec{v} = V \vec{\nabla}\cdot \vec{v}
 $$
-So $\vec{\nabla}\cdot \vec{v}$ simply gives the relative volume change of the fluid element.
+So $\vec{\nabla}\cdot \vec{v}$ simply gives the relative volume change of the fluid element, or the compression rate of volume elements
 
 ### Conservation of mass, momentum and energy for a fluid element
 
@@ -64,7 +65,7 @@ $$
 This is exaxtly the continuity equation we already encountered in Electro-Magnetic theory.
 $\rho \vec{v}$ is the current mass density. The same result could be achieved by staying in the Eulerian frame without ever using the Lagrangian frame in the same way we did in the course of FISICA 2.
 
->[!abstract] Conservation of mass
+>[!abstract] Balance equation for mass
 >
 >$$
 >	\frac{ \partial \rho }{ \partial t } =-\vec{\nabla}\cdot \rho \vec{v}
@@ -89,7 +90,7 @@ $$
 	\rho\frac{d\vec{v}}{dt}=\vec{\nabla}\cdot \sigma+\rho \vec{g}
 $$
 passing to the eulerian frame using the material derivative, we get:
->[!abstract] Conservation of momentum
+>[!abstract] Balance equation for momentum
 >
 >$$
 >		\frac{ \partial \rho \vec{v} }{ \partial t } =-\vec{\nabla}\cdot(\rho \vec{v}\vec{v}-\sigma)+\rho \vec{g}
@@ -106,15 +107,166 @@ $$
 $$
 with $u$ internal energy per unit mass.
 Proceding in a similar way as the two examples below we should get something along the lines of:
->[!abstract] Conservation of energy
+>[!abstract] Balance equation for energy
 >
 >$$
 >	\frac{ \partial \rho\epsilon }{ \partial t } =-\vec{\nabla}\cdot(\rho\epsilon \vec{v}-\sigma\cdot \vec{v}+\vec{J}^q)+\rho \vec{v}\cdot \vec{g} 
 >$$
 
 The new term $\vec{J}^q$ is the energy or heat current.
-Try deriving this as an exercise.
-### Onsager reciprocity relations
+What this is saying is that the change in energy depends from the enrgy that gets in and out of the element with the fluid flow ($\rho\epsilon \vec{v}$) plus the energy that gets exchanged with the other elements through the means of the stress Tensor ($\sigma\cdot \vec{v}$). The last term is the energy change due to heat exchange caused by dissipative processes ($\vec{J}^q$). To this we add the energy change caused by external sources ($\vec{g}$).
+
+The general structure of those 5 balance equations is the latter:
+$$
+	\frac{ \partial (\text{density}) }{ \partial t }=-\text{div}\,(\text{flux})+\text{sources} 
+$$
+The density change inside an element is attributed to the net in or outflow at the boundaries (given by the divergence of the flux) to which we add external sources or sinks.
+This is because all of those quantities are conserved at a molecular level and the only change can happen when changing the amount of molecules that get in and out form the boundaries of the fluid element.
+Energy, momentum, and mass are the only three of such conserved quantities.
+### Entropy production equation
+
+From now on I will start to use index notation for tensors.
+
+The balance equations are not closed sets of equations until we specify the form of the stress tensor $\sigma$ and the heat current $\vec{J}^q$.
+To specify their meaning we need to pursue a phenomelogical study of the dissipative effects that come into play.
+In case of complete absence of dissipative effect (ideal case) the flow is reversible, there are bi external sources and the stress tensor consists only of the pressure field that acts purely on the normal direction of the surface of the flow element. Because the pressure exerts an inward force, opposite to the normal vector, the reversible stress tensor is simply:
+$$
+	\sigma_{ij}^r=-p \delta_{ij}
+$$
+When we analyze dissipative effects we need to introduce the dissipative component of $\sigma$.
+$$
+	\sigma_{ij}^d=\sigma_{ij}-\sigma_{ij}^r
+$$
+Now, thermodynamics comes into play. The entropy of an isolated system can only increase due to dissipative processes.
+We have previously stated that the fluid element is small enough compared to the whole picture to be locally in equilibrium (i.e. temperature and energy are constant along all of the fluid element). Because of this the usual thermodynamics relations apply well to the Lagrangian picture (and should to the Eulerian view as well if we separate clearly what gets in and out of our open system). Because of this we can introduce the entropy per unit mass, $s$, to try to definy $\sigma$ and $\vec{J}$.
+We know the laws of thermodynamics for the internal energy so let's change to that.
+$$
+	u=\epsilon-\frac{v^2}{2}
+$$
+$$
+	\implies \rho  \frac{du}{dt}=\rho  \frac{d\epsilon}{dt}-\rho \vec{v}\cdot \frac{d\vec{v}}{dt}
+$$
+We already previously derived:
+$$
+	\rho\frac{dv_{j}}{dt}=\sum_{i}\frac{ \partial  }{ \partial x_{i} } \sigma_{ij}+\rho g_{j}
+$$
+So:
+$$
+	\rho \vec{v}\cdot \frac{d\vec{v}}{dt}=\sum_{ij}v_{j}\left[ \frac{ \partial \sigma_{ij} }{ \partial x_{i} } +\rho g_{j} \right]
+$$
+Let's now move to $\frac{d\epsilon}{dt}$.
+$$
+	\frac{d\epsilon}{dt}=\frac{ \partial \epsilon }{ \partial t } +\vec{v}\cdot \vec{\nabla}\epsilon
+$$
+Plugging in the energy bance equation we get:
+$$
+	\varepsilon \frac{ \partial \rho }{ \partial t }+ \rho  \frac{d\epsilon}{dt} = -\sum_{i} \frac{ \partial  }{ \partial x_{i} } (\rho\varepsilon v_{i})+\sum_{ij} \frac{ \partial  }{ \partial x_{i} } (\sigma_{ij}v_{j})-\sum_{i} \frac{\partial J_{i}^{q}}{\partial x_{i}}+\rho \sum_{i}v_{i}g_{i}+\sum_{i} \rho v_{i} \partial_{i}\epsilon
+$$
+By expanding the first and second term on the right and using, 
+$$\frac{ \partial \rho }{ \partial t } =-\rho \,\vec{\nabla}\cdot \vec{v}-\vec{v}\cdot \vec{\nabla}\rho=-\vec{\nabla}\cdot \rho \vec{v}$$
+we get:
+$$
+	\begin{aligned}
+	&-\sum_{i} \frac{ \partial  }{ \partial x_{i} } (\rho\epsilon v_{i})=-\sum_{i}[\epsilon \partial_{i}(\rho v_{i})+\rho v_{i}\partial_{i}\epsilon]
+	=\sum_{i}\left[ {\epsilon\left( -\frac{ \partial \rho }{ \partial t }  \right)}+ \rho v_{i} \partial_{i}\varepsilon\right]
+	\end{aligned}
+$$
+$$
+	\sum_{ij} \frac{ \partial  }{ \partial x_{i} } (\sigma_{ij}v_{j})=\sum_{ij} v_{j} \frac{ \partial \sigma_{ij} }{ \partial x_{i} } + \sum_{ij} \sigma_{ij} \frac{ \partial v_{i} }{ \partial x_{j} } 
+$$
+Adding everything together and simplifying we finally arrive to:
+$$
+	\rho  \frac{du}{dt}=\sum_{ij}\sigma_{ij} \frac{ \partial v_{i} }{ \partial x_{j} } -\vec{\nabla}\cdot \vec{J^q}
+$$
+Under the hypothesis of local equilibrium (so that we can apply the usual Thermodynamics Relations) we can use the so-called Gibbs-Duhem relation:
+$$
+	Tds=du+p d\rho^{-1}
+$$
+with $p$ being the pressure and $\rho$ being the density.
+Hence:
+$$
+	T \frac{ds}{dt}=\frac{du}{dt}-\frac{p}{\rho^2} \frac{d\rho}{dt}
+$$
+Let's work with this to get an equation for $s$. Let's start by expanding every material derivative.
+$$
+	\frac{ds}{st}=\frac{ \partial s }{ \partial t } +\vec{v}\cdot \vec{\nabla}s
+$$
+$$
+	\frac{d\rho}{dt}=\frac{ \partial \rho }{ \partial t } +\vec{v}\cdot \vec{\nabla}\rho=-\vec{\nabla}\cdot(\rho \vec{v})+\vec{v}\cdot \vec{\nabla}\rho=-\rho  \vec{\nabla}\cdot \vec{v}
+$$
+
+Now we get thte equation:
+$$
+	\rho \frac{ \partial s }{ \partial t } + \rho \vec{v} \cdot \vec{\nabla s}= \frac{1}{T} \sum_{ij}\sigma_{ij}\left( \frac{ \partial v_{i} }{ \partial x_{j} }-p \frac{ \partial v_{i} }{ \partial x_{i} }  \right) -\frac{\vec{\nabla}\cdot \vec{J}^q}{T}
+$$
+Now:
+$$
+	\rho \frac{ \partial s }{ \partial t } + \rho \vec{v} \cdot \vec{\nabla s} = \frac{ \partial \rho s }{ \partial t } -s \frac{ \partial \rho }{ \partial t } +\vec{\nabla}\cdot(\rho \vec{v} s)-s \underbrace{\vec{\nabla}\cdot(\rho \vec{v})}_{ \partial \rho / \partial t}=\frac{ \partial \rho s }{ \partial t } +\vec{\nabla}\cdot(\rho \vec{v} s)
+$$
+$$
+	\frac{\vec{\nabla}\cdot \vec{J}^q}{T}= \vec{\nabla}\cdot\left( \frac{\vec{J}^q}{T} \right)-\vec{J}^q\cdot \vec{\nabla}\left( \frac{1}{T} \right)
+$$
+Adding everything together we get:
+$$
+	\frac{ \partial \rho s }{ \partial t } +\vec{\nabla}\cdot\left( \rho \vec{v}s+\frac{\vec{J}^q}{T} \right)= \sum_{ij} \frac{\sigma_{ij}-p\delta_{ij}}{T} \frac{ \partial v_{i} }{ \partial x_{j} } +\vec{J}^q\cdot \vec{\nabla}\left( \frac{1}{T} \right)
+$$
+With $\sigma_{ij}-p \delta_{ij}=\sigma_{ij}-\sigma^r_{ij}=\sigma^d_{ij}$.
+This can be seen as a balance equation for entropy but it's rather an entropy production equation.
+We have two flux terms, one for the entropy carried by the fluid (convective term) and one for the entropy carried by the heat current (conductive entropy). On the right hand side we have two entropy sources, one source being the dissipative viscous term (i.e. the forces acting from the fluid on the fluid element) and the other being related to heat conduction and dissipation (this takes the name of thermodynamics force).
+
+### Newtonian fluids
+
+For a simple Newtonian fluid it is indeed possible to find $\sigma_{ij}^d$ and $\vec{J}^q$. In particular they take the following forms (although we won't derive them):
+$$
+	\sigma_{ij}^d=\eta\left( \frac{ \partial v_{j} }{ \partial x_{i} } +\frac{ \partial v_{i} }{ \partial x_{j} } -\frac{2}{3} \delta_{ij} \vec{\nabla}\cdot \vec{v} \right)+\zeta \delta_{ij} \vec{\nabla}\cdot \vec{v}
+$$
+and:
+$$
+	\vec{J}^q=-\kappa_{T}\vec{\nabla}T
+$$
+We know that the term $\vec{\nabla}\cdot \vec{v}$ measures the compression rate of volume elements, because of this, $\zeta$ takes the name of bulk/compression viscosity and explains the fluid's behaviour under compression.
+The first part of $\sigma_{ij}^d$ is traceless an this removes the $A_{ij}$ term of the velocity gradient associated with total compression ($\vec{\nabla}\cdot \vec{v}$). Therefore, this measures only the true shear in the fluid and $\eta$ is called the dynamic viscosity.
+
+The heat current, simply tells us that heat flow is proportional to the temperature gradient and temperature goes from hot to cold spots, as is well known. $\kappa_{T}$ is the thermal conductivity.
+
+With those two well defined, we finally have a closed set of equations.
+The mass conservation equation:
+$$
+	\frac{ \partial \rho }{ \partial t } -\vec{\nabla}\cdot \rho  \vec{v}
+$$
+The momentum balance equation:
+$$
+	\frac{ \partial \rho  \vec{v} }{ \partial t } =-\vec{\nabla}\cdot(\rho  \vec{v}\vec{v})-\vec{\nabla}p+\rho \vec{g}+\eta \nabla^2\vec{v}+\left( \frac{1}{3}\eta+\zeta \right)\vec{\nabla}(\vec{\nabla}\cdot \vec{v})
+$$
+And finally, we get the balance equation for internal energy:
+$$
+	\frac{ \partial \rho u }{ \partial t } =-\vec{\nabla}\cdot(\rho u \vec{v})-p \vec{\nabla}\cdot \vec{v}+\kappa_{T}\nabla^2T+\eta \sum_{ij}\left( \frac{ \partial v_{j} }{ \partial x_{i} } +\frac{ \partial v_{i} }{ \partial x_{j} } -\frac{2}{3} \delta_{ij} \vec{\nabla}\cdot \vec{v} \right) \frac{ \partial v_{i} }{ \partial x_{j} } + \zeta(\vec{\nabla}\cdot \vec{v})^2
+$$
+In this equation we can highlight the term $p \vec{\nabla}\cdot \vec{v}$ which is the work done by the pressure in compressing a volume element.
+### Incompressible flows
+
+In most cases relevant to soft and active matter, we can treat the fluid as incompressible and reduce the equations for a Newtonian fluid to the Navier-Stokes equations.
+There are more rigorous ways to show this, by using the equations governing sound and wave propagation in a fluid, but for the moment being we will only use an intuitive reasoning by saying that an incompressible fluid is one such that it's volume cannot change. This translates to having a compression rate of $0$, which means:
+$$
+	\vec{\nabla}\cdot \vec{v}=0
+$$
+### Navier-Stokes equations
+
+Let's consider an incompressible newtonian fluid which is not subject to gravity.
+In this scenario the momentum balance equation becomes:
+$$
+	\rho_{0} \frac{ \partial \vec{v} }{ \partial t } =-\rho \vec{v}\cdot \vec{\nabla}\vec{v}-\vec{\nabla }p +\eta \nabla^2\vec{v}
+$$
+$$
+	\implies \frac{ \partial \vec{v} }{ \partial t } +\vec{v}\cdot \vec{\nabla}\vec{v}=-\frac{\vec{\nabla}p}{\rho_{0}}+\nu \nabla^2\vec{v}
+$$
+with $\nu= \frac{\eta}{\rho_{0}}$ and takes the name of cinematic viscosity.
+This together with the condition of incompressibility takes the name of Navier-Stokes Equations.
+It is interesting to see how it would be totally possible to determine the pressure without ever needing additional thermodynamics information, we would instead only need the velocity field. We can thus conclude that for an incompressible fluid thermodynamics does not play an explicit role anymore.
+Although simpler than the set of equations from before, those equations are still remarkably difficult to solve and often require clever boundary conditions to simplify the problem.
+
+Additional observation: the Navier-Stokes equations are invariant under galileina transformations!
+### The Reynolds number
 
 
 

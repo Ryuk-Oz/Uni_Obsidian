@@ -8,31 +8,31 @@
         "type": "tabs",
         "children": [
           {
-            "id": "0574fcee4dc4da41",
+            "id": "ac3e791aee8a97ed",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Computazione lezione del 10-12-2026.md",
+                "file": "6. Gruppi e Algebre di Lie.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Computazione lezione del 10-12-2026"
+              "title": "6. Gruppi e Algebre di Lie"
             }
           },
           {
-            "id": "9976af3d98762636",
+            "id": "98903d2fe13e07fe",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Self study/Untitled/Basic Fluid Dynamics.md",
+                "file": "MQ lezione del 15-12-2026.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Basic Fluid Dynamics"
+              "title": "MQ lezione del 15-12-2026"
             }
           }
         ],
@@ -95,7 +95,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 294.359375
+    "width": 294.359375,
+    "collapsed": true
   },
   "right": {
     "id": "aef97c1a65414800",
@@ -201,45 +202,46 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "9976af3d98762636",
+  "active": "98903d2fe13e07fe",
   "lastOpenFiles": [
-    "Pasted image 20261211000604.png",
-    "Pasted image 20261210234639.png",
-    "Pasted image 20261210234605.png",
-    "Pasted image 20261210233307.png",
-    "Computazione lezione del 10-12-2026.md",
-    "Pasted image 20261210145121.png",
-    "Pasted image 20261210141700.png",
-    "Pasted image 20261210133919.png",
-    "Gal 2 lezione del 10-12.md",
-    "Gal 2 lezione del 4-12.md",
-    "Gal 2 lezione del 27-11.md",
-    "Computazione, lezione del 9-12.md",
-    "Computazione lezione del 3-12.md",
-    "Computazione lezione del 30-11.md",
-    "Fisica della computazione lezione dell'11-11.md",
-    "MQ esercitazione del 9-12.md",
-    "Metodi 2 lezione del 30-11.md",
-    "Uni/Uni Terzo Anno/Metodi 2/4.Funzione Gamma di Eulero.md",
-    "Destructured Notes/Destructured Metodi 2/Analiticità della funzione Gamma.md",
-    "Destructured Notes/Destructured Metodi 2/Definizione della funzione Gamma.md",
-    "Destructured Notes/Destructured Metodi 2/Continuazione di Gamma usando la Beta.md",
-    "Destructured Notes/Destructured Metodi 2/Definizione della Beta di Eulero.md",
-    "Uni/Uni Terzo Anno/Metodi 2/0. Metodi 2.md",
-    "Metodi 2 lezione del 26-11.md",
-    "Metodi 2 lezione del 2-12.md",
-    "Fisica della computazione lezione del 12-11.md",
-    "Metodi 2 lezione dell'1-12.md",
-    "Metodi 2 lezione del 3-12.md",
-    "Esercitazione di MQ del 2-12.md",
-    "Esercitazione MQ 30-11.md",
-    "Destructured Notes/Destructured Metodi 2/Continuazione analitica per ricorrenza fattoriale e poli della funzione Gamma.md",
-    "Metodi 2, lezione del 23-11.md",
+    "MQ lezione del 15-12-2026.md",
+    "6. Gruppi e Algebre di Lie.md",
+    "Self study/Untitled/Basic Fluid Dynamics.md",
+    "Uni/Uni Terzo Anno/GAL 2/1.Curve nello spazio.md",
+    "Appunti presi direttamente a lezione/MQ1/MQ lezione dell'11-12-26.md",
+    "Uni/Uni Terzo Anno/GAL 2/0. Gal 2.md",
+    "Uni/Uni Terzo Anno/GAL 2/3.Elementi di Topologia Generale.md",
+    "Uni/Uni Terzo Anno/GAL 2/2.Superfici nello spazio.md",
+    "MQ lezione del 14-12.md",
+    "Appunti presi direttamente a lezione/MQ1/MQ esercitazione del 9-12.md",
+    "Metodi 2 lezione del 14-12.md",
+    "Appunti presi direttamente a lezione/MQ1/Esercitazione di MQ del 2-12.md",
+    "Appunti presi direttamente a lezione/MQ1/Esercitazione MQ 4-11.md",
+    "Appunti presi direttamente a lezione/MQ1/Esercitazione MQ 30-11.md",
+    "Appunti presi direttamente a lezione/MQ1/Esercitazione MQ dell'1-12.md",
+    "Destructured Notes/Destructured MQ1/Autofunzioni del momento angolare, armoniche sferiche.md",
+    "Appunti presi direttamente a lezione/MQ1/MQ lezione del 24-11.md",
+    "Appunti presi direttamente a lezione/MQ1/MQ lezione del 25-11.md",
+    "Uni/Uni Terzo Anno/MQ 1/8. Momento angolare in meccanica quantistica.md",
+    "Appunti presi direttamente a lezione/Computazione/Computazione lezione del 10-12-2026.md",
+    "Appunti presi direttamente a lezione/Computazione/Computazione, lezione del 9-12.md",
+    "Appunti presi direttamente a lezione/MQ1/MQ lezione del 3 novembre.md",
+    "immagini/Pasted image 20261124095918.png",
+    "Appunti presi direttamente a lezione/Metodi/Metodi 2 esercitazione dell'11-12.md",
+    "Appunti presi direttamente a lezione/Gal/Gal 2 lezione del 4-12.md",
+    "Appunti presi direttamente a lezione/Computazione/Fisica della computazione lezione del 12-11.md",
+    "Appunti presi direttamente a lezione/Computazione/Computazione lezione del 3-12.md",
+    "Appunti presi direttamente a lezione/Computazione",
+    "immagini/Pasted image 20261211000604.png",
+    "immagini/Pasted image 20261210234639.png",
+    "immagini/Pasted image 20261210234605.png",
+    "immagini/Pasted image 20261210233307.png",
+    "immagini/Pasted image 20261210145121.png",
+    "immagini/Pasted image 20261210141700.png",
+    "immagini/Pasted image 20261210133919.png",
     "Self study/Untitled",
-    "Pasted image 20261126091706.png",
-    "Pasted image 20261125090953.png",
-    "Pasted image 20261125090201.png",
-    "Pasted image 20261124095918.png",
+    "immagini/Pasted image 20261126091706.png",
+    "immagini/Pasted image 20261125090953.png",
     "Unicità",
     "Appunti presi direttamente a lezione/MQ1",
     "Appunti presi direttamente a lezione/Metodi",
@@ -247,7 +249,6 @@
     "Appunti presi direttamente a lezione/Gal",
     "Appunti presi direttamente a lezione",
     "immagini/Immagini_metodi_2/Funzioni speciali",
-    "Destructured Notes/Destructured intro alla probabilità",
-    "Destructured Notes/Destructured MQ1"
+    "Destructured Notes/Destructured intro alla probabilità"
   ]
 }

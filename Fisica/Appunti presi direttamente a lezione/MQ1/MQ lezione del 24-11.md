@@ -208,14 +208,21 @@ $$
 	0 & 0 & 0
 	\end{pmatrix}
 $$
-che sono antisimmetrica.
+che sono antisimmetriche.
 Ci troviamo nella stessa situazione di prima (antihermitiano $\to$ antisimmetrico)!
 A questo punto torniamo alla domanda iniziale, com'è fatto $\Phi'$?(sono passato alla maiuscola per evitare confusione nella notazione)
-Mi aspetto che una rotazione attorno all'asse $z$ sia interpretabile come una traslazione di $\varphi$.
+Passando alle coordinate polari mi aspetto che una rotazione attorno all'asse $z$ sia interpretabile come una traslazione di $\varphi$.
+Ragionando in modo totalmente analogo a prima:
 $$
-	\mathcal{R}_{z}(\delta \varphi)\Phi(r,\theta,\varphi)=\Phi'(r,\theta,\varphi)=\Phi(r,\theta,\varphi-\delta \varphi)
+	\Phi'(r,\theta, \varphi+\delta \varphi)=\Phi(r,\theta,\varphi)\implies \Phi'(r,\theta, \varphi)=\Phi(r,\theta,\varphi-\delta \varphi)=\Phi(r,\theta,\varphi)-\delta \varphi\frac{ \partial \Phi }{ \partial \varphi } +O(\delta \varphi^2)
 $$
-Studiamolo attraverso un esempio.
+$$
+	\implies \delta \Phi \propto \frac{ \partial  }{ \partial \varphi } \Phi(x,y,z)
+$$
+Vediame se succede questo o meno tramite un esmpio:
+$$
+	\mathcal{R}_{z}(\delta \varphi)\Phi(r,\theta,\varphi)\equiv\Phi'(r,\theta,\varphi)=\Phi(r,\theta,\varphi-\delta \varphi)
+$$
 $$
 \begin{aligned}
 	\Phi(x,y,z)&=xyze^{ -r^2 }=(x'\cos \delta \varphi-y'\sin \delta \varphi)(x'\sin \delta \varphi+y'\cos \delta \varphi)z' e^{ -r'^2 }= \\
@@ -240,7 +247,7 @@ E:
 $$
 	\delta \Phi(x,y,z)=\frac{\delta \phi (x^2-y^2)}{xy} \Phi(x,y,z)
 $$
-Ci aspettiamo che la trasformazione dipenda dalla derivata di $\varphi$ (perchè sto traslando l'angolo), cioè:
+Abbiamo detto che ci aspettiamo che la trasformazione dipenda dalla derivata di $\varphi$, cioè:
 $$
 	\frac{ \partial  }{ \partial \varphi }=x \frac{ \partial  }{ \partial y }-y \frac{ \partial  }{ \partial x }   
 $$
@@ -252,7 +259,7 @@ dunque:
 $$
 	\delta \Phi(x,y,z)\propto \frac{ \partial  }{ \partial \varphi } \Phi(x,y,z)
 $$
-che è esattamente la stessa situazione che avevamo trovato nel caso delle traslazioni.
+che è esattamente la stessa situazione che avevamo trovato nel caso delle traslazioni e conferma la nostra ipotesi iniziale.
 
 
 

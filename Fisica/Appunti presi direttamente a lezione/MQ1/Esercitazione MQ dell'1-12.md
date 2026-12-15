@@ -16,15 +16,15 @@ Vogliamo trovare una base di autostati per $S_{tot}$ e $J$.
 
 #### 2.1 Struttura dello spazio di Hilbert
 
-Per un sistema di 2 particelle con $S_{1}$ e $S_{2}$, lo spazio di Hilbert per la particella 1, $\mathcal{H}$, ha dimensione $2S_{1}+1$. $\mathcal{H}_{2}$ per la particella $2$ ha dimensione $2S_{2}+1$.
+Per un sistema di 2 particelle con $s_{1}$ e $s_{2}$, lo spazio di Hilbert per la particella 1, $\mathcal{H}$, ha dimensione $2s_{1}+1$. $\mathcal{H}_{2}$ per la particella $2$ ha dimensione $2s_{2}+1$.
 $$
-	\ket{S_{k},m_{k}} \in \mathcal{H}_{k}\quad k=1,2
-$$
-$$
-	S_{k,z}\ket{S_{k},m_{k}}=\hbar m_{k}\ket{S_{k},m_{k}}  
+	\ket{s_{k},m_{k}} \in \mathcal{H}_{k}\quad k=1,2
 $$
 $$
-	S^2_{k}\ket{S_{k},m_{k}}=\hbar^2 S_{k}(S_{k}+1)\ket{S_{k},m_{k}} 
+	S_{k,z}\ket{s_{k},m_{k}}=\hbar m_{k}\ket{s_{k},m_{k}}  
+$$
+$$
+	S^2_{k}\ket{s_{k},m_{k}}=\hbar^2 s_{k}(s_{k}+1)\ket{s_{k},m_{k}} 
 $$
 Lo spazio di Hilbert per spin totale è:
 $$
@@ -37,7 +37,7 @@ $$
 dove $\ket{\psi_{k}}\in \mathcal{H}_{k}$.
 
 Facciamo un esempio:
-Condideriamo $S_{1}=1$ e $S_{2}=\frac{1}{2}$. Usiamo una rappresentazione matriciale in cui:
+Condideriamo $s_{1}=1$ e $s_{2}=\frac{1}{2}$. Usiamo una rappresentazione matriciale in cui:
 $$
 	\ket{1,0}=\begin{pmatrix}
 	0 \\
@@ -97,38 +97,38 @@ $$
 $$
 Posso "facilmente" verificare che:
 $$
-	(S_{1x}\otimes \mathbb{1})(\ket{S_{1},m_{1}}\otimes \ket{S_{2},m_{2}} )=(S_{1x}\ket{S_{1},m_{1}} )\otimes \ket{S_{2},m_{2}} 
+	(S_{1x}\otimes \mathbb{1})(\ket{s_{1},m_{1}}\otimes \ket{s_{2},m_{2}} )=(s_{1x}\ket{s_{1},m_{1}} )\otimes \ket{s_{2},m_{2}} 
 $$
 
-#### 2.2 Gli autostato di momento angolare totale
+#### 2.2 Gli autostati del momento angolare totale
 
-se $\ket{S,m}\in \mathcal{H}$ è un autostato di $\vec{S}$ totale.
+se $\ket{s,m}\in \mathcal{H}$ è un autostato di $\vec{S}$ totale.
 $$
-	S^2\ket{S,m}=\hbar^2s(s+1)\ket{S,m}  
+	S^2\ket{s,m}=\hbar^2s(s+1)\ket{s,m}  
 $$
 $$
-	S_{z}\ket{S,m}=\hbar m \ket{S,m}  
+	S_{z}\ket{s,m}=\hbar m \ket{s,m}  
 $$
 In generale:
 $$
-	\ket{S\,m} \neq \ket{S_{1}\,m_{1}} \otimes \ket{S_{2}\,m_{2}}  
+	\ket{s\,m} \neq \ket{s_{1}\,m_{1}} \otimes \ket{s_{2}\,m_{2}}  
 $$
-dove $\ket{S_{k}\,m_{k}}$ sono gli autostati di $S_{k}$.
+dove $\ket{s_{k}\,m_{k}}$ sono gli autostati di $S_{k}$.
 Come costruisco una base di autostati?
 Facciamo il conto esplicito.
 $$
-	S_{z}(\ket{S_{1}m_{1}} \otimes \ket{S_{2}m_{2}}) =(S_{1z}\ket{S_{1}m_{1}} )\otimes \ket{S_{2}m_{2}}+\ket{S_{1}m_{1}}\otimes (S_{2z}\ket{S_{2}m_{2}} )  
+	S_{z}(\ket{s_{1}m_{1}} \otimes \ket{s_{2}m_{2}}) =(S_{1z}\ket{s_{1}m_{1}} )\otimes \ket{s_{2}m_{2}}+\ket{s_{1}m_{1}}\otimes (S_{2z}\ket{s_{2}m_{2}} )  
 $$
 Applicando quello che sappiamo sugli autovalori di $S_{z}$ troviamo:
 $$
-	S_{z}(\ket{S_{1}m_{1}} \otimes \ket{S_{2}m_{2}})=\hbar (m_{1}+m_{2})\ket{S_{1}m_{1}} \otimes \ket{S_{2}m_{2}} \implies \ket{S_{1}m_{1} }\otimes \ket{S_{2}m_{2}} \text{ è un autostato di }S_{z} 
+	S_{z}(\ket{s_{1}m_{1}} \otimes \ket{s_{2}m_{2}})=\hbar (m_{1}+m_{2})\ket{s_{1}m_{1}} \otimes \ket{s_{2}m_{2}} \implies \ket{s_{1}m_{1} }\otimes \ket{s_{2}m_{2}} \text{ è un autostato di }S_{z} 
 $$
 
 Per $S^2$ invece?
 $$
 	\begin{aligned}
-	&S^2(\ket{S_{1}m_{1}}\otimes \ket{S_{2}m_{2}}  )= \\
-	&=(S^2_{1}\ket{S_{1}m_{1}} )\otimes \ket{S_{2}m_{2}}+\ket{S_{1}m_{1}} \otimes (S_{2}^2\ket{S_{2}m_{2}} ) +2\sum_{i=xy}(S_{1i}\ket{S_{1}m_{1}} )\otimes (S_{2i}\ket{S_{2}m_{2}} )=\\
+	&S^2(\ket{s_{1}m_{1}}\otimes \ket{s_{2}m_{2}}  )= \\
+	&=(S^2_{1}\ket{s_{1}m_{1}} )\otimes \ket{s_{2}m_{2}}+\ket{s_{1}m_{1}} \otimes (S_{2}^2\ket{s_{2}m_{2}} ) +2\sum_{i=xy}(S_{1i}\ket{s_{1}m_{1}} )\otimes (S_{2i}\ket{s_{2}m_{2}} )=\\
 	&=\hbar^2(s_{1}(s_{1}+1)+s_{2}(s_{2}+1)+2m_{1}m_{2})\ket{s_{1}m_{1}}\otimes \ket{s_{2}m_{2}} +2\sum_{i=xy}(S_{1i}\ket{s_{1}m_{1}}\otimes S_{2i}\ket{s_{2}m_{2}}  ) 
 	\end{aligned}
 $$
@@ -150,7 +150,7 @@ $$
 $$
 $$
 	\begin{aligned}
-	S^2(\ket{S_{1}m_{1}}\otimes \ket{S_{2}m_{2}}  )= &\hbar^2[(s_{1}(s_{1}+1)+s_{2}(s_{2}+1)+2m_{1}m_{2})\ket{s_{1}m_{1}}\otimes \ket{s_{2}m_{2}} + \\
+	S^2(\ket{s_{1}m_{1}}\otimes \ket{s_{2}m_{2}}  )= &\hbar^2[(s_{1}(s_{1}+1)+s_{2}(s_{2}+1)+2m_{1}m_{2})\ket{s_{1}m_{1}}\otimes \ket{s_{2}m_{2}} + \\
 	+&  f_{+}(s_{1},m_{1})f_{-}(s_{2}m_{2})\ket{s_{1},m_{1}+1} \otimes \ket{s_{2},m_{2}-1}+\\ 
 	+&f_{-}(s_{1},m_{1})f_{+}(s_{2}m_{2})\ket{s_{1},m_{1}-1}\otimes \ket{s_{2},m_{2}+1}  ]
 	\end{aligned}
@@ -204,6 +204,3 @@ Per gli autostati con $s<s_{1}+s_{2}$ dobbiamo iniziare con un Ansatz per lo sta
 Ora siamo pronti a fare un esercizio esplicito.
 aggiungi ultima parte su spazi di Hilbert come combinazione lineare
 
-
-
-NOTA: CAMBIA S in s NEGLI AUTOSTATI

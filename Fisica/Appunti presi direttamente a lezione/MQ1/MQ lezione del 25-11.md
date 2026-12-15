@@ -1,7 +1,7 @@
 
 Scriviamo l'operatore di rotazione di un angolo $\delta \varphi$, cioè l'operatore che ci da una trasformazione infinitesima.
 $$
-	\mathcal{R}_{z}(\delta \varphi)= \mathbb{1}-\delta \varphi \frac{ \partial  }{ \partial \varphi } +O(\delta \varphi^2)\to e^{ -\delta \varphi \frac{ \partial  }{ \partial \delta \varphi }  }
+	\mathcal{R}_{z}(\delta \varphi)= \mathbb{1}-\delta \varphi \frac{ \partial  }{ \partial \varphi } +O(\delta \varphi^2)\to e^{ -\delta \varphi \frac{ \partial  }{ \partial\varphi }  }
 $$
 Cosa succede con campi vettoriali?
 Studiamo un esempio:
@@ -18,7 +18,7 @@ Cosa succede se provo ad applicargli una rotazione?
 $$
 	\begin{cases}
 	x=x' \cos \varphi-y'\sin \varphi \\
-	y=-x'\sin \varphi+y'\cos \varphi \\
+	y=x'\sin \varphi+y'\cos \varphi \\
 	z=z'
 	\end{cases}
 $$
@@ -36,7 +36,7 @@ In particolare troviamo:
 $$
 	\begin{cases}
 	A'_{x}=A_{x}\cos \varphi+A_{y}\sin \varphi=x'\sin \varphi \cos \varphi+y'^2\cos^2 \varphi \\
-	A'_{y}=-A_{x}\sin \varphi+A_{y}\cos \varphi=-x'\sin^2\varphi+y'\sin \varphi \cos \\var\phi
+	A'_{y}=-A_{x}\sin \varphi+A_{y}\cos \varphi=-x'\sin^2\varphi-y'\sin \varphi \cos \varphi  \\
 	A'_{z}=A_{z}=0
 	\end{cases}
 $$
@@ -54,7 +54,7 @@ Cerchiamo la trasformazione infinitesima
 $$
 	\vec{A}'(\vec{x})=\begin{pmatrix}
 	x\sin \varphi \cos \varphi+y\cos^2\varphi \\
-	-x\sin^2\varphi+y\sin \varphi \cos \varphi \\
+	-x\sin^2\varphi-y\sin \varphi \cos \varphi \\
 	0 
 	\end{pmatrix}\underset{\varphi\to{0}}{\to} \begin{pmatrix}
 	\varphi x+y \\
@@ -106,6 +106,7 @@ $$
 	\mathcal{R_{z}}=\exp\left[ \delta \varphi \frac{ \partial  }{ \partial \varphi }  \right](\exp[\delta \varphi\, r_{z}])
 $$
 $\frac{ \partial  }{ \partial \varphi }$ è il momento angolare, invece $r_{z}$ è ciò che chiameremo Spin.
+$\frac{ \partial  }{ \partial \varphi }$ mi dice come si traformano le coordinate sotto rotazioni, mentre $r_{z}$ mi dice come si trasforma il campo.
 Osservazione, questo esiste anche in Meccanica Classica!
 Servono a rappresentare oggetti con trasformazioni non banali sotto gruppo delle rotazioni. Ciò che è esclusivo della meccanica quantistica è la possibilità di avere valori di $j$ seminiteri.
 

@@ -1,4 +1,5 @@
 
+Termodinamica a livello di una singola traiettoria.
 ![[Pasted image 20261210133919.png]]
 Le righe blu rappresentano i livelli energetici, $x$ è la traiettoria del sistema.
 Uno schema di questo tipo ci descrive i tempi di permanenza del sistema in vari stati energetici.

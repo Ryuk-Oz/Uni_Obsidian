@@ -89,7 +89,7 @@ $$
 	\implies \frac{ \partial  }{ \partial t } \hat{\rho} = \frac{ \partial  }{ \partial t } (\ket{\psi} \bra{\psi} )=\left( \frac{ \partial  }{ \partial t } \ket{\psi}  \right)\bra{\psi} +\ket{\psi} \left( \frac{ \partial  }{ \partial t } \bra{\psi}  \right)=-\frac{i}{\hbar}\hat{H}\ket{\psi} \bra{\psi} +\frac{i}{\hbar}\ket{\psi} \bra{\psi} \hat{H}
 $$
 $$
-	\implies \frac{ \partial \hat{\rho} }{ \partial t } =-i\hbar [\hat{H},\hat{\rho}]
+	\implies \frac{ \partial \hat{\rho} }{ \partial t } =-\frac{i}{\hbar} [\hat{H},\hat{\rho}]
 $$
 
 
@@ -108,9 +108,9 @@ $$
 
 Uno stato misto è un insieme statistico di stati puri
 $$
-	\hat{\rho}=\sum_{i} \rho_{i}\hat{\rho}_{i}
+	\hat{\rho}=\sum_{i} p_{i}\hat{\rho}_{i}
 $$
-dove $\rho_{i}$ sono probabilità $\rho_{i}\in \mathbb{R}$ con $0\leq \rho_{i}\leq 1$ e $\sum_{i} \rho_{i}=1$.
+dove $p_{i}$ sono probabilità $p_{i}\in \mathbb{R}$ con $0\leq p_{i}\leq 1$ e $\sum_{i} p_{i}=1$.
 Dove $\hat{\rho}_{i}$ sono matrici densità per stati puri. Cioè:
 $$
 	\hat{\rho}_{i}= \ket{\psi_{i}} \bra{\psi_{i}} 
@@ -204,7 +204,7 @@ $$
 $$
 
 
-#### Evoluzione temporale per matrici identità
+#### Evoluzione temporale per matrici densità
 
 Abbiamo visto che:
 $$
