@@ -8,35 +8,57 @@
         "type": "tabs",
         "children": [
           {
-            "id": "ac3e791aee8a97ed",
+            "id": "dc40c1e0c7f050e1",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "6. Gruppi e Algebre di Lie.md",
+                "file": "Appunti presi direttamente a lezione/MQ1/MQ lezione dell'11-12-26.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "6. Gruppi e Algebre di Lie"
+              "title": "MQ lezione dell'11-12-26"
             }
           },
           {
-            "id": "98903d2fe13e07fe",
+            "id": "a75251e481ddbd42",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "MQ lezione del 15-12-2026.md",
+                "file": "Uni/Uni Terzo Anno/MQ 1/10. Leggi di Trasformazione, quantità conservate e Spin.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "MQ lezione del 15-12-2026"
+              "title": "10. Leggi di Trasformazione, quantità conservate e Spin"
+            }
+          },
+          {
+            "id": "d7afefb45dd94585",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Appunti presi direttamente a lezione/Metodi/Metodi 2 lezione del 30-11.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Metodi 2 lezione del 30-11"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -95,8 +117,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 294.359375,
-    "collapsed": true
+    "width": 294.359375
   },
   "right": {
     "id": "aef97c1a65414800",
@@ -202,46 +223,46 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "98903d2fe13e07fe",
+  "active": "dc40c1e0c7f050e1",
   "lastOpenFiles": [
-    "MQ lezione del 15-12-2026.md",
-    "6. Gruppi e Algebre di Lie.md",
-    "Self study/Untitled/Basic Fluid Dynamics.md",
-    "Uni/Uni Terzo Anno/GAL 2/1.Curve nello spazio.md",
+    "Uni/Uni Terzo Anno/MQ 1/10. Leggi di Trasformazione, quantità conservate e Spin.md",
     "Appunti presi direttamente a lezione/MQ1/MQ lezione dell'11-12-26.md",
-    "Uni/Uni Terzo Anno/GAL 2/0. Gal 2.md",
-    "Uni/Uni Terzo Anno/GAL 2/3.Elementi di Topologia Generale.md",
-    "Uni/Uni Terzo Anno/GAL 2/2.Superfici nello spazio.md",
-    "MQ lezione del 14-12.md",
-    "Appunti presi direttamente a lezione/MQ1/MQ esercitazione del 9-12.md",
-    "Metodi 2 lezione del 14-12.md",
-    "Appunti presi direttamente a lezione/MQ1/Esercitazione di MQ del 2-12.md",
-    "Appunti presi direttamente a lezione/MQ1/Esercitazione MQ 4-11.md",
-    "Appunti presi direttamente a lezione/MQ1/Esercitazione MQ 30-11.md",
-    "Appunti presi direttamente a lezione/MQ1/Esercitazione MQ dell'1-12.md",
-    "Destructured Notes/Destructured MQ1/Autofunzioni del momento angolare, armoniche sferiche.md",
-    "Appunti presi direttamente a lezione/MQ1/MQ lezione del 24-11.md",
     "Appunti presi direttamente a lezione/MQ1/MQ lezione del 25-11.md",
+    "Appunti presi direttamente a lezione/Metodi/Metodi 2, lezione del 23-11.md",
+    "Appunti presi direttamente a lezione/Metodi/Metodi 2 lezione del 30-11.md",
+    "Uni/Uni Terzo Anno/Metodi 2/8. Funzioni Ipergeometriche.md",
+    "Combinazione di spin.md",
+    "Trasformazione di campi in meccanica quantistica.md",
+    "Trasformazione di campi vettoriali classici.md",
+    "Trasformazioni di campi scalari classici.md",
+    "Destructured Notes/Destructured Metodi 2/Equazioni totalmente Fuchsiane.md",
+    "Destructured Notes/Destructured Metodi 2/Equazione ipergeometrica.md",
+    "Destructured Notes/Destructured Metodi 2/Simbolo di Riemann.md",
+    "Appunti presi direttamente a lezione/Metodi/Metodi 2 lezione del 26-11.md",
+    "Indice Generale.md",
+    "Uni/Uni Terzo Anno/Metodi 2/0. Metodi 2.md",
+    "Appunti presi direttamente a lezione/MQ1/Esercitazione MQ dell'1-12.md",
+    "Appunti presi direttamente a lezione/Metodi/Metodi 2 lezione del 26-10.md",
+    "Appunti presi direttamente a lezione/Metodi/Metodi 2 lezione del 12-11.md",
+    "Uni/Uni Terzo Anno/Metodi 2/7. Sviluppi Asintotici.md",
+    "Appunti presi direttamente a lezione/MQ1/MQ lezione del 24-11.md",
     "Uni/Uni Terzo Anno/MQ 1/8. Momento angolare in meccanica quantistica.md",
-    "Appunti presi direttamente a lezione/Computazione/Computazione lezione del 10-12-2026.md",
-    "Appunti presi direttamente a lezione/Computazione/Computazione, lezione del 9-12.md",
-    "Appunti presi direttamente a lezione/MQ1/MQ lezione del 3 novembre.md",
+    "immagini/Pasted image 20261222164953.png",
+    "TCF 13-11 Pseudocode.md",
+    "Destructured Notes/Destructured Metodi 2/Metodo della fase stazionaria per lo studio asintotico di integrali.md",
+    "Templates/template-lezione.md",
+    "immagini/Pasted image 20261222164156.png",
+    "Destructured Notes/Destructured MQ1/Autovalori del momento angolare ed operatori gradino.md",
+    "immagini/Pasted image 20261215090728.png",
+    "immagini/Pasted image 20261218100404.png",
+    "immagini/Pasted image 20261218095059.png",
+    "immagini/Pasted image 20261218091056.png",
     "immagini/Pasted image 20261124095918.png",
-    "Appunti presi direttamente a lezione/Metodi/Metodi 2 esercitazione dell'11-12.md",
-    "Appunti presi direttamente a lezione/Gal/Gal 2 lezione del 4-12.md",
-    "Appunti presi direttamente a lezione/Computazione/Fisica della computazione lezione del 12-11.md",
-    "Appunti presi direttamente a lezione/Computazione/Computazione lezione del 3-12.md",
     "Appunti presi direttamente a lezione/Computazione",
     "immagini/Pasted image 20261211000604.png",
     "immagini/Pasted image 20261210234639.png",
     "immagini/Pasted image 20261210234605.png",
-    "immagini/Pasted image 20261210233307.png",
-    "immagini/Pasted image 20261210145121.png",
-    "immagini/Pasted image 20261210141700.png",
-    "immagini/Pasted image 20261210133919.png",
     "Self study/Untitled",
-    "immagini/Pasted image 20261126091706.png",
-    "immagini/Pasted image 20261125090953.png",
     "Unicità",
     "Appunti presi direttamente a lezione/MQ1",
     "Appunti presi direttamente a lezione/Metodi",

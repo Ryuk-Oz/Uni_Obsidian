@@ -1,4 +1,6 @@
 
+LA LEZIONE PRIMA è sul QUADERNO ROSSO
+
 ### Funzioni di Bessel
 
 vedi su moodle la soluzione per serie all'equazione di Bessel.

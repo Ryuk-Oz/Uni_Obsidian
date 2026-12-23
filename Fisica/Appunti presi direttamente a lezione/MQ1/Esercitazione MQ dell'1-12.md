@@ -30,14 +30,20 @@ Lo spazio di Hilbert per spin totale è:
 $$
 	\mathcal{H}=\mathcal{H}_{1}\otimes \mathcal{H}_{2}
 $$
-lo stato $\ket{\psi}\in \mathcal{H}$ può essere scritto come:
+Analogamente lo spazio di Hilbert TOTALE (non quello legato al solo spin) di una particella dotata di spin sarà:
+$$
+	\mathcal{H}=\mathcal{H}_{\text{spazio}}\otimes \mathcal{H}_{S}
+$$
+Dove $\mathcal{H}_{\text{spazio}}$ è lo spazio di Hilbert attribuibile ai gradi di libertà spaziali, la cui base può essere $\{ x,y,z \}$ , $\{ p_{x},p_{y},p_{z} \}$ , $\{ H,L^2,L_{z} \}$ ecc... in base a quali sono le simmetrie del sistema.
+
+Tornando al caso di 2 particelle con spin diverso, lo stato $\ket{\psi}\in \mathcal{H}$ può essere scritto come. (Attenzione: considero sempre e solo lo spazio $\mathcal{H}_{S}$ d'ora in poi, anche se lo chiamo $\mathcal{H}$).
 $$
 	\ket{\psi}=\ket{\psi_{1}}\otimes \ket{\psi_{2}}   
 $$
 dove $\ket{\psi_{k}}\in \mathcal{H}_{k}$.
 
 Facciamo un esempio:
-Condideriamo $s_{1}=1$ e $s_{2}=\frac{1}{2}$. Usiamo una rappresentazione matriciale in cui:
+Condideriamo $s_{1}=1$ e $s_{2}=\frac{1}{2}$. Usiamo una base in cui:
 $$
 	\ket{1,0}=\begin{pmatrix}
 	0 \\
@@ -114,8 +120,7 @@ $$
 	\ket{s\,m} \neq \ket{s_{1}\,m_{1}} \otimes \ket{s_{2}\,m_{2}}  
 $$
 dove $\ket{s_{k}\,m_{k}}$ sono gli autostati di $S_{k}$.
-Come costruisco una base di autostati?
-Facciamo il conto esplicito.
+Questo risulta chiaro quando andiamo a fare il conto esplicito.
 $$
 	S_{z}(\ket{s_{1}m_{1}} \otimes \ket{s_{2}m_{2}}) =(S_{1z}\ket{s_{1}m_{1}} )\otimes \ket{s_{2}m_{2}}+\ket{s_{1}m_{1}}\otimes (S_{2z}\ket{s_{2}m_{2}} )  
 $$
@@ -128,7 +133,7 @@ Per $S^2$ invece?
 $$
 	\begin{aligned}
 	&S^2(\ket{s_{1}m_{1}}\otimes \ket{s_{2}m_{2}}  )= \\
-	&=(S^2_{1}\ket{s_{1}m_{1}} )\otimes \ket{s_{2}m_{2}}+\ket{s_{1}m_{1}} \otimes (S_{2}^2\ket{s_{2}m_{2}} ) +2\sum_{i=xy}(S_{1i}\ket{s_{1}m_{1}} )\otimes (S_{2i}\ket{s_{2}m_{2}} )=\\
+	&=(S^2_{1}\ket{s_{1}m_{1}} )\otimes \ket{s_{2}m_{2}}+\ket{s_{1}m_{1}} \otimes (S_{2}^2\ket{s_{2}m_{2}} ) +2\sum_{i=xyz}(S_{1i}\ket{s_{1}m_{1}} )\otimes (S_{2i}\ket{s_{2}m_{2}} )=\\
 	&=\hbar^2(s_{1}(s_{1}+1)+s_{2}(s_{2}+1)+2m_{1}m_{2})\ket{s_{1}m_{1}}\otimes \ket{s_{2}m_{2}} +2\sum_{i=xy}(S_{1i}\ket{s_{1}m_{1}}\otimes S_{2i}\ket{s_{2}m_{2}}  ) 
 	\end{aligned}
 $$
@@ -146,7 +151,7 @@ $$
 $$
 Ricordandoci che:
 $$
-	S_{\pm}\ket{s\,m}=\underbrace{\hbar \sqrt{ s(s+1)-m(m+1) }}_{f_{\pm}(x,y)}\ket{s\,m\pm_{1}}  
+	S_{\pm}\ket{s\,m}=\underbrace{\hbar \sqrt{ s(s+1)-m(m\pm1) }}_{f_{\pm}(s,m)}\ket{s\,m\pm {1}}  
 $$
 $$
 	\begin{aligned}
@@ -155,10 +160,10 @@ $$
 	+&f_{-}(s_{1},m_{1})f_{+}(s_{2}m_{2})\ket{s_{1},m_{1}-1}\otimes \ket{s_{2},m_{2}+1}  ]
 	\end{aligned}
 $$
-
+Ne possiamo concludere che $\ket{s_{1}m_{1}}\otimes \ket{s_{2}m_{2}}$ non è una base di autostati.
 Come posso costruire una base di autostati per spin totale in $\mathcal{H}$? Abbiamo più metodi.
 
-1. Costruiamo la rappresentazione seplicita della matrice $S^2$ (nella base di 
+1. Costruiamo la rappresentazione esplicita della matrice $S^2$ (nella base di 
    $\ket{s_{1}m_{1}}\otimes \ket{s_{2}m_{2}}$ )per poi diagonalizzarla.
 $$
 	[S^2]_{\ket{s_{1}m_{1}}\otimes \ket{s_{2}m_{2}}}=U\underbrace{[S^2]_{\ket{sm} }}_{\text{matrice diagonale}}U^T
@@ -171,7 +176,6 @@ I coefficienti di questa espensione sono noti come coefficienti di Clebsh-Gordon
 $$
 	\ket{s,m}=\sum_{m_{1},m_{2}} C^{sm}_{s_{1}m_{1}s_{2}m_{2}} \ket{s_{1}m_{1}}\otimes \ket{s_{2}m_{2}}  
 $$
-LA CHIEDE ALL'ESAME
 
 2. Osserviamo che se i valori di $m_{1}$ e $m_{2}$ sono massimali o minimali lo stato 
    $\ket{s_{1},\pm s_{1}}\otimes \ket{s_{2},\pm s_{2}}$ è autostato di $S^2$.
@@ -199,8 +203,10 @@ Possiamo mostrare che:
 $$
 	\sum^{s_{1}+s_{2}}_{s=|s_{1}-s_{2}|}(2s+1)=(2s_{1}+1)(2s_{2}+1)
 $$
-Per gli autostati con $s<s_{1}+s_{2}$ dobbiamo iniziare con un Ansatz per lo stato $\ket{s,s}$ usando gli autostati $\ket{s_{1}\,m_{1}}\otimes \ket{s_{2}\,m_{2}}$ dove $m_{1}+m_{2}=s$.
+Per gli autostati con $s<s_{1}+s_{2}$ dobbiamo iniziare con un Ansatz per lo stato $\ket{s,s}$ usando gli autostati $\ket{s_{1}\,m_{1}}\otimes \ket{s_{2}\,m_{2}}$ dove $m_{1}+m_{2}=s$. A questo punto procediamo nuovamente utilizzando gli operatori gradino $S_{-}$.
+Infatti possiamo scrivere:
+$$
+	\mathcal{H}=\mathcal{H}_{1} \otimes  \mathcal{H}_{2} = \mathcal{H}_{s_{1}+s_{2}}\oplus \dots \oplus \mathcal{H}_{|s_{1}-s_{2}|}
+$$
 
-Ora siamo pronti a fare un esercizio esplicito.
-aggiungi ultima parte su spazi di Hilbert come combinazione lineare
 

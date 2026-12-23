@@ -80,4 +80,53 @@ $$
 $$
 Equazione Radiale di Shrödinger.
 
+Da questa è possibile ricondursi all'EdS ridotta nel seguente modo. Definiamo:
+$$
+	\chi(r)\equiv r\varphi(r)\implies \varphi(r)= \frac{\chi(r)}{r}
+$$
+Al che:
+$$
+	\begin{aligned}
+	\frac{d\varphi}{dr}&=-\frac{1}{r^2} \chi(r)+\frac{1}{r} \frac{d\chi}{dr}\\
+	\frac{d^2\varphi}{dr^2} &=\frac{2}{r^3} \chi(r) -\frac{2}{r^2} \frac{d\chi}{dr} +\frac{1}{r} \frac{d^2\chi}{dr^2}
+	\end{aligned}
+$$
+sostituendo nell'edS il pezzo cinetico si semplifica a $\frac{1}{r} \frac{d^2\chi}{dr^2}$.
+Il termine cinetico contiene un $\frac{1}{r}$ ma questo è presente anche in tutti gli altri e possiamo andare a semplificarlo.
+Dunque:
+$$
+	\frac{d^2\chi}{dr^2}+\left[  \frac{2\mu}{\hbar^2}(E-V(r))-\frac{l(l+1)}{r^2} \right]\chi(r)=0
+$$
+Possiamo fare alcune considerazioni:
+1. il termine $\frac{l(l+1)}{r^2}$ è un potenziale repulsivo proporzionale al momento angolare, si tratta dunque del termine centrifugo (barriera centrifuga).
+$$
+	V_{eff}(r)\equiv V(r)+ \frac{\hbar^2l(l+1)}{2\mu r^2}
+$$
+2. Un ICOC è costituita da $\{ H,L^2,L_{z} \}$. Infatti:
+$$
+	[L^2,p_{r}^2]=0\implies\left[ L^2,|\vec{p}|^2=p_{r^2}+\frac{|\vec{L}|^2}{r^2} \right]\implies[L^2,H]=0
+$$
+in quanto $H=\frac{|\vec{p}|^2}{2\mu}+V(r)$.
+In modo analogo $[L_{z},H]=0$ e sappiamo già che $[L^2,L_{z}]=0$.
+Nel caso classico avrei 6 osservabili, come atteso nel caso quantistico ne ho 3.
+3. $\varphi(r)\to \varphi_{nl}(r)$ e ($E\to E_{n}$ per STATI legati). 
+   La soluzione generale sarà:
+$$
+   	\psi(r,\theta,\varphi)=\sum_{n,l,m} c_{nlm} \varphi_{nl}(r)Y^{m}_{l}(\theta,\varphi)
+   $$
+4. Normalizzazione in coordinate polari sferiche:
+$$
+\begin{aligned}
+	1&=(\psi_{nlm}, \psi_{nlm})\equiv \int d^3r |\psi_{nlm}|^3 \\
+&=\int^\infty_{0} dr\, r^2\, |\varphi_{nl}|^2 \underbrace{\int^1_{-1} d\cos \theta \int^{2\pi}_0 d\varphi\, |Y_{l}^m(\theta,\varphi)|^2}_{=1} =\\
+&=\int^\infty_{0} dr\, |\chi_{nl}|^2
+\end{aligned}
+$$
+5. Condizioni al contorno per $\chi_{nl}(r)$
+$$
+	\chi_{nl}(r)\underset{r\to \infty}{\to} 0 \implies \chi_{nl}(r)\sim r^{-\alpha},\, \text{con } \alpha> \frac{1}{2}
+$$
+   Questa  richiesta non dipende dalla normalizzabilità ma è richiesta affinchè $\varphi_{nl}(r) \in \mathcal{D}(p_{r}^2)$.
+
+
 **Lezione Associata:** [[9. Atomo di Idrogeno]]

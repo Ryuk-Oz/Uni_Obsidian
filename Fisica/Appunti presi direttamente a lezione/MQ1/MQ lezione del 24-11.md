@@ -75,11 +75,11 @@ $$
 $$
 cioè posso fattorizzare la densità di probabilità.
 
-Proviamo a farlo nell'esempio di prima.
+Provando a farlo nell'esempio di prima:
 $$
 	\rho_{1,0} (r)= \frac{1}{\pi} \left( \frac{Z}{a_{0}} \right)^{3/2} r^2 e^{ -(2Z/a_{0})\cdot r }
 $$
-e vediamo che $r_{max}= \frac{a_{0}}{Z}$.
+vediamo che $r_{max}= \frac{a_{0}}{Z}$.
 
 
 ### Trasformazioni, simmetrie e leggi di conservazione
@@ -103,7 +103,7 @@ $$
 	z'=z'(x,y,z)
 	\end{cases}
 $$
-Come si trasforma $\varphi$?
+Come si trasforma $\varphi$? Partendo dall'esempio della temperatura sappiamo che anche cambiando coordinate, questa dovrà restare invariata "nello stesso punto dello spazio", indipendentemente da che coordinate usiamo per descriverlo.
 $$
 	\varphi \longrightarrow \varphi':\varphi'(x',y',z')=\varphi(x,y,z)
 $$

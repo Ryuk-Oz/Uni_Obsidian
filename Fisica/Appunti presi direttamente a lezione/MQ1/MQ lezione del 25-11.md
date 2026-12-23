@@ -101,14 +101,14 @@ Possiamo quindi riscrivere ulteriormente:
 $$
 	\delta \vec{A}(\vec{x})=\varphi\left( \frac{ \partial  }{ \partial \varphi } +r_{z} \right)\vec{A}(\vec{x})
 $$
-L'operatore è dunque:
+In maniera analoga al caso sclare l'operatore risulta dunque:
 $$
 	\mathcal{R_{z}}=\exp\left[ \delta \varphi \frac{ \partial  }{ \partial \varphi }  \right](\exp[\delta \varphi\, r_{z}])
 $$
 $\frac{ \partial  }{ \partial \varphi }$ è il momento angolare, invece $r_{z}$ è ciò che chiameremo Spin.
 $\frac{ \partial  }{ \partial \varphi }$ mi dice come si traformano le coordinate sotto rotazioni, mentre $r_{z}$ mi dice come si trasforma il campo.
 Osservazione, questo esiste anche in Meccanica Classica!
-Servono a rappresentare oggetti con trasformazioni non banali sotto gruppo delle rotazioni. Ciò che è esclusivo della meccanica quantistica è la possibilità di avere valori di $j$ seminiteri.
+Servono a rappresentare oggetti con trasformazioni non banali sotto gruppo delle rotazioni. Ciò che è esclusivo della meccanica quantistica è la possibilità di avere valori di $j$ seminiteri e quantizzati.
 
 Passiamo alla meccanica quantistica.
 In MQ le funzioni d'onda che abbiamo incontrato fin'ora si comportano come campi scalari
@@ -135,7 +135,7 @@ $$
    $$
 	\psi'(r,\theta,\varphi)=e^{ -\frac{i}{\hbar} \delta \varphi \,\hat{n}\cdot \vec{L} }\psi(r,\theta,\varphi)
    $$
-In meccanica quantistica possono esistere dei campi vettoriali? Delle funzioni d'onda multicomponenti $\vec{\psi}$? La risposta a questa domanda è empirica ed è affermativa.
+In meccanica quantistica possono esistere dei campi vettoriali? Delle funzioni d'onda multicomponenti $\vec{\psi}$? La risposta a questa domanda ha natura empirica ed è affermativa.
 
 Se esistono $\psi$ a molte componenti $\psi_{\alpha}$:
 $$
@@ -155,7 +155,7 @@ $j$ è ciò che chiamiamo spin.
 
 ### Spin semi-intero
 
-Il caso (ad esempio) di SPIN $\frac{1}{2}$ ($j= \frac{1}{2}$, $2j+1=2$) non ha equivalente classico perchè necessita del piano complesso.
+Il caso (ad esempio) di SPIN $\frac{1}{2}$ ($j= \frac{1}{2}$, $2j+1=2$) non ha equivalente classico perchè necessita del piano complesso (questo vale più in generale nel caso di spin semi-intero.
 $$
 	\sigma_{x}=\begin{pmatrix}
 	0 & 1 \\
@@ -249,14 +249,14 @@ $$
 	\bra{\alpha'}Q\ket{\beta'}=\bra{\alpha}T^{\dagger}QT\ket{\alpha} \implies Q'=T^{\dagger}QT    
 $$
 **Oss:**
-Posso passare facilmente al linguaggio delle $\psi$. Usiamo come esempio l'operatore di traslazione
+Posso passare facilmente al linguaggio delle $\psi$ (funzioni d'onda). Usiamo come esempio l'operatore di traslazione
 $$
 	\ket{\alpha} \to \ket{\alpha'} \equiv T(a)\ket{\alpha} 
 $$
 $$
 	\braket{ x | \alpha' }\equiv \psi_{\alpha}(x)\equiv \psi_{\alpha}'(x)=\bra{x} T(a)\ket{\alpha}=\int dy\;\underbrace{\bra{x}T(a)\ket{y}}_{\braket{ x | y+a }=\delta(x-y-a) } \braket{ y | \alpha } =\psi_{\alpha}(x-a)       
 $$
-**Oss:** $\bra{\alpha'}Q\ket{\alpha'} \neq \bra{\alpha}Q\ket{\alpha}$.
+**Oss:** in generale $\bra{\alpha'}Q\ket{\alpha'} \neq \bra{\alpha}Q\ket{\alpha}$.
 
 
 

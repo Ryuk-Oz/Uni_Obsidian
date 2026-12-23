@@ -1,11 +1,11 @@
 
-### Metdodo della fase stazionaria
+### Metodo della fase stazionaria
 
-Consideriamo un integrale:
+Consideriamo un integrale di tipo diverso ancora:
 $$
 	I(t)=\int^b_{a} e^{ ith(x) }g(x) dx,\quad [a,b]\in \mathbb{R}, \quad h(x),g(x)\in \mathbb{R}
 $$
-Ma l'esponenziale è complesso $\implies g(x)$ viene integrato con una fase.
+Questa volta l'esponenziale è complesso $\implies g(x)$ viene integrato con una fase.
 
 Riprendiamo il lemma di Riemann:
 $$
@@ -14,7 +14,6 @@ $$
 cioè $I(t)=o(1)$, con adeguate ipotesi su $h(x)$.
 "La funzione oscilla molte volte e ogni contributo si cancella con il proprio opposto".
 Non sappiamo con che andamento $I(t)$ vada a 0.
-
 Partiamo dal caso in cui $h'(x)\neq0,\, \forall x\in[a,b]$. Allora posso riscrivere l'integrale come:
 $$
 	I(t)=\int^b_{a} (e^{ ith(x) }ith'(x)) \frac{g(x)}{ith'(x)}\, dx
@@ -50,7 +49,7 @@ $\gamma$ passa già per il punto stazionario, ma ci passa in maniera corretta?
 Se così non fosse, posso deformare il cammino in modo da passare per $x_{0}$ nel modo giusto?
 $f'(z)=ih'(z), \quad f'(z)=0\to h'(z)=0,\;z=x_{0}$.
 $f''(z)=ih''(z)$.
-Riprendendo la rischiesta della lezione precedente:
+Riprendendo la rischiesta imposta allo studio di punti a sella imponiamo:
 $$
 	\mathrm{Re}f(z)-\mathrm{Re}f(x_{0})<0
 $$
@@ -76,7 +75,7 @@ Dunque scegliendo il caso migliore possibile, $\sin(\dots)=1$, troviamo:
 $$
 	\alpha+2\varphi=\frac{\pi}{2}+2k\pi\implies \varphi=\frac{\pi}{4}-\frac{\alpha}{2}+k\pi
 $$
-Nel caso in cui $h''(x_{0})> 0$, scegliamo $\alpha=0$. Qualora $h''(x_{0})<0$, scegliamo $\alpha=\pi$. Questo ci lascia con 2 soli possibili valori di $\varphi$.
+Per un cammno che giace sull'asse reale, nei casi in cui $h''(x_{0})> 0$, scegliamo $\alpha=0$. Qualora $h''(x_{0})<0$, scegliamo $\alpha=\pi$. Questo ci lascia con 2 soli possibili valori di $\varphi$.
 $$
 	\begin{cases}
 	\varphi=\frac{\pi}{4}, & \alpha=0 \\
@@ -98,7 +97,7 @@ $$
 $$
 il fattore $e^{ \pm i\pi/4 }$ esce dal cambio di variabile nel differenziale.
 
-Osservazione: Con la mia curva posso evitare di passare per altri punti in cui la parte immaginaria di $h(z)$ si annulla. Ma esistono 2 punti per i quali siamo costretti a passare in cui la parte immaginaria di $h(z)$ si annulla, i 2 estremi!
+Osservazione: Con la mia curva posso evitare di passare per altri punti in cui la parte immaginaria di $h(z)$ si annulla. Ma esistono 2 punti per i quali siamo costretti a passare dvoe la parte immaginaria di $h(z)$ si annulla, i 2 estremi!
 Ma abbiamo già calcolato il contributo di questi termini, e contribuisce in modo minore, come $O\left( \frac{1}{t} \right)$.
 
 Facciamo un esempio.
@@ -107,8 +106,8 @@ $$
 	I(\lambda)=\int^3_{0} x e^{ i\lambda [(x^3/3)-x]}\, dx,\quad \lambda\to \infty
 $$
 $h(x)=\frac{1}{3}x^3-x\to h'(x)=x^2-1=0\to x=\pm1$
-Potrei passare anche per $x=-1$ deformando la curva. Per il momento escludiamolo, per studiarlo meglio più avanti.
-$h''(x)=2x\to h'(1)=2>0, \quad \varphi= \frac{\pi}{4}$
+Potrei passare anche per $x=-1$ deformando la curva. Per il momento escludiamolo, per studiarlo meglio più avanti. Facendo la scelta di angolo più naturale si ha:
+$h''(x)=2x\to h''(1)=2>0, \quad \varphi= \frac{\pi}{4}$
 $$
 	z-1=\rho e^{ i\pi/4 },\quad dz=e^{ i\pi/4 }d\rho
 $$
@@ -123,7 +122,7 @@ Dunque:
 $$
 	\begin{aligned}
 	I(\lambda)&=e^{ -i 2\lambda/3 } e^{ i \pi/4 }\int e^{ -\lambda \rho^2 }e^{ i\lambda/3\;\rho^3 e^{ i 3\pi/4 } } (\rho e^{ i\pi/4 }+1)d\rho=\\
-	&=e^{ i\pi/4 } e^{ -i 2\lambda/3 } \int d\rho e^{ -\lambda \rho^2 }\left[ \left( 1+\frac{i\lambda}{3} \rho^3 e^{ i_{3}\pi/4 } -\frac{1}{2} \frac{\lambda^2}{9} \rho^6 e^{ i 3\pi/2 }+\dots\right)(1+\rho e^{ i\pi/4 }) \right]
+	&=e^{ i\pi/4 } e^{ -i 2\lambda/3 } \int d\rho e^{ -\lambda \rho^2 }\left[ \left( 1+\frac{i\lambda}{3} \rho^3 e^{ i{3}\pi/4 } -\frac{1}{2} \frac{\lambda^2}{9} \rho^6 e^{ i 3\pi/2 }+\dots\right)(1+\rho e^{ i\pi/4 }) \right]
 	\end{aligned}
 $$
 Proviamo a calcolare l'ordine 0 ed l'ordine 1, tenendo in considerazione anche il contributo dato dagli estremi di integrazione.
@@ -134,7 +133,7 @@ $$
 	&=e^{ i\pi/4 } e^{ -i 2\lambda/3 }\sqrt{ \frac{\pi}{\lambda} }\left( 1-\frac{i{7}}{48} \frac{1}{\lambda} \right)
 	\end{aligned}
 $$
-A questo andrebbe aggiunto il contributo degli estremi. AGGIUNGILO A CASA!
+A questo andrebbe aggiunto il contributo degli estremi che sappiamo avere andamento $O\left( \frac{1}{\lambda} \right)$
 
 Affrontiamo l'altro problema che abbiamo temporaneamente ignorato.
 Perchè non posso deformare la mia curva per passare in $x=-1$?
@@ -155,11 +154,11 @@ che ha come soluzioni:
 $$
 	\{ y=0 \}\cup \left\{  x^2-\frac{1}{3}y^2=1  \right\}
 $$
-FAI IL DIEGNO CON L'IPERBOLE A CASA
+![[Pasted image 20261222164156.png]]
 
 Per passare $-1$ devo sempre attraversare zone proibite.
 
-Esempio difficile ma utile per MQ2
+Esempio utile per MQ2
 
 $$
 	I(z)=\int_{\gamma} e^{ zt -1/3\, t^3} \, dt
@@ -179,12 +178,12 @@ Voglio che l'integrale esista, dunque mi interessano le curve che a $\pm \infty$
 Se voglio parte reale positiva devo imporre $\cos 3\varphi>0$, cioè:
 $$
 	-\frac{\pi}{2}<3\varphi< \frac{\pi}{2}\to \begin{cases}
-	-\frac{\pi}{6}<\varphi< \frac{5}{6}\pi \\
+	-\frac{\pi}{6}<\varphi< \frac{1}{6}\pi \\
 	\frac{\pi}{2}<\varphi< \frac{5}{6}\pi \\
 	\frac{7}{6}\pi < \varphi< \frac{3}{2}\pi
 	\end{cases}
 $$
-DISEGNA LE 3 REGIONI!
+![[Pasted image 20261222164953.png]]
 Scegliamo come curva $\gamma$ un retta parallela all'asse immaginario, con parte reale negativa. Posso parametrizzare una curva di questo tipo come:
 $$
 	\gamma: \tau\to t=i\tau-\varepsilon
@@ -198,7 +197,7 @@ $$
 	dt= \sqrt{ z }dw
 	\end{cases}
 $$
-Con $z \in \mathbb{R}_{+}$ il cammino di integrazione resta lo stesso (RIFLETTI SU QUESTO PUNTO).
+Con $z \in \mathbb{R}_{+}$ il cammino di integrazione resta lo stesso.
 $$
 	I(t)=\sqrt{ z }\int_{\gamma} dw\, e^{ z^{3/2}(w-1/3\, w^3) }
 $$
@@ -245,5 +244,5 @@ $$
 	f(w)=-w-\frac{1}{3}w^3\to f'(w)=-1-w^2
 $$
 e $f'(w)=0$ solo quando $w=\pm i$.
-Come procedo ora?
+A questo punto procedo come studiato.
 

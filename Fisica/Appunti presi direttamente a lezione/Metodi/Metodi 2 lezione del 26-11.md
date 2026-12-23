@@ -136,11 +136,10 @@ $$
 	\beta_{1} & \beta_{2} & \beta_{3}
 	\end{Bmatrix}
 $$
-Qual è la trasformazione $z\to w$?
+Qual è la trasformazione $z\to w$ che porta $\xi_{1}$ in 0, $\xi_{2}$ in 1 e $\xi_{3}$ in $\infty$?
 $$
 	w= \frac{(z-\xi_{1})(\xi_{2}-\xi_{3})}{(z-\xi_{3})(\xi_{2}-\xi_{1})}
 $$
-(Ricostruiscila con il ragionamento).
 Ulteriormente possiamo scrivere:
 $$
 	\dots=w^{\alpha_{1}}(1-w)^{\alpha_{2}}P \begin{Bmatrix}
@@ -152,10 +151,12 @@ $$
 Possiamo dunque ricondurci sempre alla risoluzione di una tipologia ben precisa di equazioni differenziali, l'equazione IPERGEOMETRICA.
 
 ### Equazione ipergeometrica
+
+Chiamiamo equazioni ipergeometriche equazioni con la seguente struttura:
 $$
 	z(1-z)u''+[c-(a+b+1)z]u'-abu=0
 $$
-Riscriviamo $P(z)$ in forma generale e compariamola a quella che possiamo estrarre dall'equazione:
+Riscriviamo $P(z)$ in forma generale e paragoniamola a quella che possiamo estrarre dall'equazione:
 $$
 	P(z)=\frac{A_{1}}{z}+\frac{A_{2}}{z-1}=\frac{(A_{1}+A_{2})z-A_{1}}{z(z-1)}=\frac{(a+b+1)z-c}{z(z-1)}
 $$
@@ -188,7 +189,7 @@ $$
 	1-c & c-a-b & b
 	\end{Bmatrix}
 $$
-La **soluzione intorno a 0** di quest'equazione prende il nome di FUNZIONE IPERGEOMETRICA.
+La **soluzione intorno a 0** di quest'equazione prende il nome di **funzione ipergeometrica**.
 
 Dal teorema di Fuchs sappiamo che:
 $$
@@ -201,7 +202,7 @@ $$
 $$
 	u_{1}''=\sum^\infty_{k=0} k(k-1) c_{k} z^{k-2}
 $$
-Sostituiamo:
+Sostituiamo nell'equazione:
 $$
 	\sum^\infty_{k=0}k(k-1)c_{k}z^{k-1}-\sum^\infty_{k=0}k(k-1)c_{k}z^k+c\sum^\infty_{k=0}kc_{k}z^{k-1}-(a+b+1)\sum^\infty_{k=0}kc_{k}z^k-ab\sum^\infty_{k=0}c_{k}z^k=0
 $$
@@ -210,7 +211,7 @@ Sommiamo tutto ciò che è già espresso in potenze di $0$, poi aggiustiamo ciò
 $$
 	\sum^\infty_{k=0}z^kc_{k}[-k^2+\cancel{k}-(a+b+\cancel{1})k-ab]+\sum^\infty_{k=0}z^{k-1}c_{k}k(k-1+c)=0
 $$
-La seconda sommatoria è nulla per $k=0$, in realtà sto sommando da $k=1$:
+La seconda sommatoria è nulla per $k=0$, dunque sto sommando da $k=1$:
 $$
 	\sum^\infty_{k=0}c_{k}z^{k-1}k(k-1+c)=\sum^\infty_{k=1}c_{k}z^{k-1}k(k-1+c)=\sum^\infty_{l=0} c_{l+1}z^l(l+1)(l+c)
 $$
@@ -221,7 +222,7 @@ Ora posso comodamente unire le 2 serie.
 $$
 	\sum^\infty_{k=0}z^k[-c_{k}(k+a)(k+b)+(k+a)(k+c)c_{k+1}]=0
 $$
-A questo punto posso trovare la relazione di ricorrenza, sapendo che le parentesi quadre devono annullarsi.
+Cerchiamo la relazione di ricorrenza, sapendo che le parentesi quadre devono annullarsi.
 $$
 	c_{k+1}=\frac{(k+a)(k+b)}{(k+1)(k+c)}c_{k}
 $$
@@ -233,7 +234,7 @@ dove $(a)_{k}$ è il simbolo di Pochhammer.
 $$
 	(a)_{k}=a(a+1)(a+2)\dots(a+k-1)= \frac{\Gamma(a+k)}{\Gamma(a)}
 $$
-Dunque la soluzione all'ipergeometrica è:
+Dunque la prima soluzione all'ipergeometrica intorno a 0 è:
 
 >[!abstract] Funzione ipergeometrica
 >
@@ -243,7 +244,7 @@ Dunque la soluzione all'ipergeometrica è:
 
 Questa converge nel cerchio unitario centrato in $z=0$.
 
-Torniamo al simbolo di Riemann:
+Torniamo al simbolo di Riemann e portiamo fuori il coefficiente $1-c$ dalla prima colonna:
 $$
 	P\begin{Bmatrix}
 	0 & 1 & \infty \\
@@ -262,7 +263,7 @@ $$
 $$
 	a'=a+1-c, \quad b'=b+1-c
 $$
-Trovo il simbolo:
+Riscriviamo il simbolo con le variabili rinominate:
 $$
 	P\begin{Bmatrix}
 	0 & 1 & \infty \\
@@ -274,11 +275,11 @@ L'ipergeometrica associata è
 $$
 	F(a',b',c',z)=F(a+1-c,b+1-c,2-c,z)
 $$
-Questa ci permette di scrivere l'altra soluzione all'equazione:
+Questa ci permette di scrivere l'altra soluzione all'equazione (intorno a $z=0$):
 $$
 	u_{2}=z^{1-c} F(a+1-c,b+1-c,2-c,z)
 $$
-E possiampo scrivere la soluzione generale
+Unendo le due troviamo la soluzione generale:
 
 >[!abstract] Soluzione generale di un equazione ipergeometrica intorno a 0
 >
@@ -287,7 +288,7 @@ E possiampo scrivere la soluzione generale
 >$$
 
 Se $c$ è un intero negativo, tutto questo non funziona, infatti $(c)_{k}=0, \; \forall c\in \mathbb{N}_{-}$.
-Se invece $c$ è un intero positivo, allora per lo stesso motivo non esiste 
+Se invece $c$ è un intero positivo per lo stesso motivo non esiste 
 $F(a+1-c,b+1-c,2-c,z)$.
 Dunque $c \not\in \mathbb{N}$. Questo ha senso anche ripensando a quello che si è visto a metodi $1$, sappiamo infatti che per $c$ intero nella soluzione deve comparire un termine logaritmico altrimenti le mie 2 soluzioni $u_{1}$ e $u_{2}$ non sarebbero linearmente indipendenti.
 

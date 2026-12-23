@@ -1,6 +1,8 @@
 
 ### Equazioni differenziali lineari del secondo ordine (a coefficienti costanti)
- $$
+ 
+ Iniziamo rinfrescando la memoria su alcuni concetti noti.
+$$
 	u''(z)+P(z)u'(z)+Q(z)u(z)=0
  $$
  A metodi 1 abbiamo imparato a risolvere equazioni di questo tipo in intorni di punti Fuchsiani, $\xi$.
@@ -17,14 +19,14 @@ $$
 $$
 	P(z)\sim \frac{A}{z}+O\left( \frac{1}{z^2} \right), \qquad Q(z)\sim \frac{B}{z^2}+O\left( \frac{1}{z^3} \right)
  $$
- Per studiare l'$\infty$ si usa il seguente cambio di variabile nell'equazione differenziale, $z=\frac{1}{w}$ e la si studia nell'intorno di $w=0$. Ricordandoci di dover tener conto di come agisce il cambio di variabile sulle derivate:
+ Per studiare l'$\infty$ si riscrive l'equazione differenziale tramite il seguente cambio di variabile, $z=\frac{1}{w}$ e la si studia nell'intorno di $w=0$. Ricordandoci di dover tener conto di come agisce il cambio di variabile sulle derivate:
 $$
 	P(z)\to P\left( \frac{1}{w} \right)=\hat{P}(w)
  $$
  con $\hat{P}$ che è una funzione DIVERSA da $P$.
 
 Quando $P(z)$ e $Q(z)$ sono regolari, l'integrale generale $k_{1} u_{1}(z)+k_{2}u_{2}(z)=u(z)$ è regolare.
-Al contrario, dove $P(z)$ e $Q(z)$ sono singolari, in generale lo è anche l'integrale generale.
+Al contrario, dove $P(z)$ e $Q(z)$ sono singolari, di norma lo è anche l'integrale generale.
 In particolare nel caso di $\xi$ singolarità fuchsiane sono in grado di trovare 2 parametri $\alpha$ e $\beta$ ($\alpha>\beta$) tali che:
 $$
 	u(z)=k_{1}u_{1}(z)+k_{2}u_{2}(z)
@@ -40,16 +42,16 @@ $$
 $$
 A questo punto risolviamo l'equazione indiciale:
 $$
-	\rho^2+(p_{0}-1)+q_{0}=0
+	\rho^2+(p_{0}-1)\rho+q_{0}=0
 $$
 per trovare $\alpha$ e $\beta$.
-(All'infinito l'equazione indiciale è $\rho^2-(p_{0}-1)+q_{0}=0$).
+(All'infinito l'equazione indiciale è $\rho^2-(p_{0}-1)\rho+q_{0}=0$).
 
-A metodi 1 abbiamo dato in pasto questa soluzione all'equazione differenziale e abbiamo verificato che funzionasse.
+A metodi 1 abbiamo dato in pasto questa soluzione all'equazione differenziale e abbiamo verificato che funzionasse, ricavando una relazione di ricorrenza
 
 ### Equazioni totalemente fuchsiane
 
-Oggi ci occupiamo di equazioni TOTALMENTE fuchsiane, cioè equazioni per le quali TUTTE le singolarità sono punti Fuchsiani.
+In questo corso ci concentriamo su equazioni TOTALMENTE fuchsiane, cioè equazioni per le quali TUTTE le singolarità sono punti Fuchsiani.
 
 Supponiamo ci siano $n$ punti fuchsiani $\xi_{i}$. $P(z)$ deve essere necessariamente la somma di tanti termini del seguente tipo:
 $$
@@ -70,18 +72,18 @@ Se l'$\infty$ è fuchsiano queste forme variano leggermente.
 
 **Oss:** nell'intorno di un singolo punto il ragionamento di Fuchs che abbiamo rivisto in precedenza continua ad essere valido.
 
-Possiamo dimostrare che conoscendo la posizione dei punti fuchsiani la funzione $P$ è completamente determinata ma lo stesso non vale per $Q$. Possiamo determinare i coefficienti $\hat{B}_{i}$ ma non i coefficienti $C_{i}$. Infatti:
+Possiamo dimostrare che conoscendo la posizione dei punti fuchsiani la funzione $P$ è completamente determinata ma lo stesso non vale per $Q$. Possiamo infatti determinare i coefficienti $\hat{B}_{i}$ ma non i coefficienti $C_{i}$:
 $$
 	\begin{cases}
 	p_{0}=\lim_{ z \to \xi_{i} } P(z)(z-\xi_{i})=A_{i} \\
 	q_{0}=\lim_{ z \to \xi_{i} } Q(z)(z-\xi_{i})^2=\hat{B}_{i}  
 	\end{cases}
 $$
-risolvendo l'equazione indiciale:
+possiamo risolvere l'equazione indiciale:
 $$
 	\rho^2+(A_{i}-1)\rho + \hat{B}_{i}=0
 $$
-e troviamo $\alpha_{i}\beta_{i}=\hat{B}_{i}$ e $\alpha_{i}+\beta_{i}=1-A_{i}$.
+così facendo troviamo $\alpha_{i}\beta_{i}=\hat{B}_{i}$ e $\alpha_{i}+\beta_{i}=1-A_{i}$.
 **Oss:**
 $$
 	\sum^n_{i=1} (\alpha_{i}+\beta_{i})=\sum^n_{i=1} (1-A_{i})=n-2
@@ -93,7 +95,7 @@ Dunque la condizione di fuchsianità TOTALE restringe enormemente il numero di s
 
 Proviamo a vedere cosa succede incrementando gradualmente il numero di punti Fuchsiani.
 
-### 1 punto fuchsiano
+#### 1 punto fuchsiano
 
 Iniziamo dal caso a 1 punto fuchsiano e supponiamo che questo punto sia $z=\infty$.
 Se l'unico punto fuchsiano è $z=\infty$ allora $P(z)$ e $Q(z)$ devono essere regolari $\forall z$ al finito, e:
@@ -101,7 +103,7 @@ $$
 	P \underset{z\to \infty}{\sim} \frac{A}{z}+\dots, \qquad Q(z)\underset{z\to \infty}{\sim} \frac{B}{z^2}+\dots
 $$
 Dunque sono regolari anche all'infinito.
-L'unica funzione regolare ovunque che sia annulla all'infinito è:
+L'unica funzione regolare ovunque, che sia annulla all'infinito è:
 $$
 	P=Q=0
 $$
@@ -109,15 +111,14 @@ e l'equazione diventa banale:
 $$
 	u''(z)=0\implies u(z)=az+b
 $$
-
-Studiamo ora il caso di un punto fuchsiano in $z=\xi$.
+Complicando leggermente le cose possiamo studiare $z=\xi$.
 $$
 	P(z)=\frac{p(z)}{z-\xi}= \frac{A}{z-\xi}
 $$
 $$
 	Q(z)=\frac{q(z)}{(z-\xi)^2} = \frac{B}{(z-\xi)^2}
 $$
-A questo punto imponiamo che l'$\infty$ si regolare e otteniamo $A=2$ e $B=0$.
+A questo punto imponiamo che l'$\infty$ sia regolare e otteniamo $A=2$ e $B=0$.
 l'equazione diventa:
 $$
 	u''+\frac{z}{z-\xi}u'=0 \implies u(z)=\frac{a_{1}}{z-z_{0}}+a_{0}
@@ -126,9 +127,9 @@ Facendo un cambio di variabile (trasformazione di Moebius) del tipo:
 $$
 	w=\frac{1}{z-\xi}
 $$
-ritroviamo un equazione per $w$ con punto fuchsiano all'infinito e regolare al finito.
+ritroviamo un equazione per $w$ con punto fuchsiano all'infinito e sempre regolare al finito, come quella discussa subito prima.
 
-### 2 punti fuchsiani
+#### 2 punti fuchsiani
 
 Iniziamo dallo studio del caso in cui $0$ e $\infty$ sono punti fuchsiani.
 
@@ -153,7 +154,7 @@ $$
 	Q(z)=\frac{B}{z^2}
 	\end{cases}
 $$
-Se questo è vero, l'equazione diventa:
+Sostituendole nell'equazione otteniamo:
 $$
 	u''+\frac{A}{z}u'+\frac{B}{z^2}u=0
 $$
@@ -162,7 +163,6 @@ $$
 	\frac{d^2u}{dw^2}+(A-1) \frac{du}{dw}+Bu=0
 $$
 che è un equazione a coefficienti costanti.
-
 Questa la sappiamo risolvere. Risolviamo l'equazione indiciale:
 $$
 	\rho^2+(A-1)+B=0\implies \alpha,\beta
@@ -181,9 +181,10 @@ All'infinito l'equazione indiciale è $\rho^2-(A-1)\rho + q=0$ e le soluzioni so
 
 Discorsi analoghi si possono fare fissando 2 punti fuchsiani qualunque.
 
-### 3 punti Fuchsiani
+#### 3 punti Fuchsiani
 
-considero $\xi_{1}, \xi_{2}, \xi_{3}$ tutti al finito. Sappiamo che:
+Studiamo infine il caso a 3 punti fuchsiani
+Considero $\xi_{1}, \xi_{2}, \xi_{3}$ tutti al finito. Sappiamo che:
 $$
 	P(z)=\frac{A_{1}}{z-\xi_{1}}+\frac{A_{2}}{z-\xi_{2}}+\frac{A_{3}}{z-\xi_{3}}
 $$
@@ -240,10 +241,10 @@ E troviamo effettivamente
 $$
 	\sum^3_{i=1}\alpha_{i}+\beta_{i}=3-2=1
 $$
-(in generale $n-2$).
+(in generale $=n-2$).
 ### Simbolo di Riemann
 
-Il comportamento della soluzione dipende dai 3 punti singolari, e dalle soluzioni all'equazione indiciale. Queste informazioni sono racchiuse nel simbolo di Riemann.
+Il comportamento della soluzione di un'equazione totalmente fuchsiana con 3 singolarità dipende dai 3 punti singolari, e dalle soluzioni all'equazione indiciale. Queste informazioni sono racchiuse nel cosiddetto simbolo di Riemann.
 $$
 	P \begin{Bmatrix}
 	\xi_{1} & \xi_{2} & \xi_{3} \\
@@ -253,7 +254,7 @@ $$
 $$
 Questi simboli permettono di semplificare notevolemente la soluzione.
 Posso ad esempio scambiare le colonne del simbolo di riemann, infatti i punti del piano complesso non sono ordinati. Oppure posso invertire $\alpha$ e $\beta$ di una singola colonna, in quanto la scelta di quale sia la prima soluzione dell'equazione indiciale è totalmente arbitraria. Ulteriormente, l'equazione differenziale è lineare, dunque $P$ è determinato a meno di una costante moltiplicativa.
-Altre proprietà meno ovvie sonmo se le seguenti:
+Altre proprietà meno ovvie sono se le seguenti:
 $$
 		P \begin{Bmatrix}
 	\xi_{1} & \xi_{2} & \xi_{3} \\
@@ -265,12 +266,11 @@ $$
 	\beta_{1} & \beta_{2} & \beta_{3}
 	\end{Bmatrix}
 $$
-dove ho applicato una trasformazione di moebius:
+dove ho applicato una trasformazione di Moebius:
 $$
 	z'=\frac{az+b}{cz+d}, \qquad \xi_{i}'= \frac{a\xi_{i}+b}{c\xi_{i}+d}
 $$
-Con un po' di conti questo si può verificare (fatto sul quaderno, non ritengo utile riportarlo, nel caso volessi rifarlo ricordati che $ad-bc=1$, io ho verificato che ad ogni $\xi'_{i}$ corrispondesse la stessa equazione indiciale, forse si può operare direttamente sulla soluzione).
-Possiamo dimostrarlo facilemte localmente:
+Con un po' di conti questo si può verificare in forma generale, ma è molto più semplice vederlo da un punto di vista locale:
 $$
 	\begin{aligned}
 	(z'-\xi_{i}')^{\alpha_{i}}&=\left( \frac{az+b}{cz+d}-\frac{a\xi_{i}+b}{c\xi_{i}+d} \right)^{\alpha_{i}}\\ 
@@ -285,7 +285,7 @@ $$
 	\xi_{1} & \xi_{2} & \xi_{3} \\
 	\alpha_{1} & \alpha_{2} & \alpha_{3}  & z\\
 	\beta_{1} & \beta_{2} & \beta_{3}
-	\end{Bmatrix} = (z-\xi_{1})^{\gamma_{1}}(z-\xi_{2})^{\gamma_{2}}(z-\xi_{3})^{\gamma_{3}}P\begin{Bmatrix}
+	\end{Bmatrix} =  (z-\xi_{1})^{\gamma_{1}}(z-\xi_{2})^{\gamma_{2}}(z-\xi_{3})^{\gamma_{3}}P\begin{Bmatrix}
 	\xi_{1} & \xi_{2} & \xi_{3} \\
 	\alpha_{1}-\gamma_{1} & \alpha_{2}-\gamma_{2} & \alpha_{3}-\gamma_{3} & z \\
 	\beta_{1}-\gamma_{1} & \beta_{2}-\gamma_{2} & \beta_{3}-\gamma_{3}
@@ -330,3 +330,19 @@ $$
 	\end{Bmatrix}
 $$
 (Che corrisponde all'equazione ipergeometrica)
+$$
+	P\begin{Bmatrix}
+	\xi_{1} & \xi_{2} & \xi_{3} \\
+	\alpha_{1} & \alpha_{2} & \alpha_{3} & z \\
+	\beta_{1} & \beta_{2} & \beta_{3}
+	\end{Bmatrix}=P\begin{Bmatrix}
+	0 & 1 & \infty \\
+	\alpha_{1} & \alpha_{2} & \alpha_{3} & w \\
+	\beta_{1} & \beta_{2} & \beta_{3}
+	\end{Bmatrix}
+$$
+Qual è la trasformazione $z\to w$ che porta $\xi_{1}$ in 0, $\xi_{2}$ in 1 e $\xi_{3}$ in $\infty$?
+$$
+	w= \frac{(z-\xi_{1})(\xi_{2}-\xi_{3})}{(z-\xi_{3})(\xi_{2}-\xi_{1})}
+$$
+Usando la proprietà appena discussa otteniamo ulteriormente:
